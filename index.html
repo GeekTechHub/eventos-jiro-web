@@ -1,0 +1,1372 @@
+<!doctype html>
+<html lang="es" data-view="mobile">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eventos Jiro · El lujo del prestigio | Organización, decoración y alquiler de mobiliario</title>
+<meta name="description" content="Eventos Jiro: organización, decoración y montaje de eventos, alquiler de sillas, mesas, mantelería, cristalería, vajillas y equipos de buffet en República Dominicana. Salón propio para 110 personas.">
+<meta name="theme-color" content="#080808">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Eventos Jiro · El lujo del prestigio">
+<meta property="og:description" content="Organización, decoración y alquiler de mobiliario para bodas, cumpleaños y eventos empresariales en República Dominicana.">
+<meta property="og:image" content="assets/img/detalle-logo-jiro.webp">
+<link rel="icon" type="image/webp" href="assets/img/logo-eventos-jiro.webp">
+<link rel="apple-touch-icon" href="assets/img/logo-eventos-jiro.webp">
+<link rel="preload" as="image" href="assets/img/mesa-verde-dorado.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Eventos Jiro", "slogan": "El lujo del prestigio", "description": "Organización, decoración y montaje de eventos; alquiler de mobiliario, cristalería, vajillas y equipos de buffet; salón de eventos para 110 personas.", "telephone": ["+1-809-847-4966", "+1-849-377-0100"], "sameAs": ["https://www.instagram.com/jiroeventos/"], "areaServed": "República Dominicana", "image": "assets/img/detalle-logo-jiro.webp", "logo": "assets/img/logo-eventos-jiro.webp"}</script>
+<style>
+html,body{margin:0;background:#080808}
+html[data-view="desktop"],html[data-view="desktop"] body{background:#FAF8F3}
+#app:empty::before{content:"EVENTOS JIRO";display:flex;height:100vh;align-items:center;justify-content:center;color:#D4AF37;font:600 20px/1 Georgia,serif;letter-spacing:.3em}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript><div style="color:#FAF8F3;font-family:sans-serif;padding:32px;text-align:center"><h1>Eventos Jiro · El lujo del prestigio</h1><p>Activa JavaScript para ver el catálogo. WhatsApp: <a style="color:#D4AF37" href="https://wa.me/18098474966">809-847-4966</a> · <a style="color:#D4AF37" href="https://wa.me/18493770100">849-377-0100</a> · <a style="color:#D4AF37" href="https://www.instagram.com/jiroeventos/">@jiroeventos</a></p></div></noscript>
+<template id="tpl-foto"><x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<style>
+body{margin:0}
+.jf-img{transform:scale(var(--z,1));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.jf:hover .jf-img{transform:scale(calc(var(--z,1) * 1.05))}
+@media (prefers-reduced-motion: reduce){.jf-img{transition:none}}
+</style>
+</helmet>
+<div class="jf" role="img" aria-label="{{label}}" style="position: relative; width: 100%; height: {{h}}; background: {{bg}}; border-radius: {{r}}; overflow: hidden; display: flex; align-items: center; justify-content: center; font-family: Inter, system-ui, sans-serif; color: #D4AF37">
+<sc-if value="{{hasSrc}}" hint-placeholder-val="{{true}}">
+<img class="jf-img" src="{{src}}" alt="" loading="lazy" decoding="async" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: {{pos}}; transform-origin: {{pos}}; --z: {{z}}">
+</sc-if>
+<sc-if value="{{noSrc}}" hint-placeholder-val="{{false}}">
+<div aria-hidden="true" style="position: absolute; inset: 10px; border: 1px solid rgba(212,175,55,0.22); border-radius: {{ri}}"></div>
+<div aria-hidden="true" style="position: absolute; width: {{ring}}; height: {{ring}}; border-radius: 50%; border: 1px solid rgba(212,175,55,0.16)"></div>
+<div aria-hidden="true" style="position: relative; width: {{iz}}; height: {{iz}}; display: flex">
+<svg width="100%" height="100%" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+<sc-if value="{{i.silla}}" hint-placeholder-val="{{true}}"><path d="M16 6h16v16H16z"/><path d="M19 10h10M19 14h10M19 18h10"/><path d="M13 22h22v4H13z"/><path d="M15 26v16M33 26v16M17 35h14"/></sc-if>
+<sc-if value="{{i.mesa}}" hint-placeholder-val="{{false}}"><ellipse cx="24" cy="16" rx="19" ry="6"/><path d="M5 16v4c0 3 8.5 6 19 6s19-3 19-6v-4"/><path d="M14 25l-4 17M34 25l4 17M24 26v16"/></sc-if>
+<sc-if value="{{i.sofa}}" hint-placeholder-val="{{false}}"><path d="M8 22v-6a4 4 0 0 1 4-4h24a4 4 0 0 1 4 4v6"/><path d="M4 24a3 3 0 0 1 6 0v4h28v-4a3 3 0 0 1 6 0v10H4z"/><path d="M8 34v5M40 34v5"/></sc-if>
+<sc-if value="{{i.copa}}" hint-placeholder-val="{{false}}"><path d="M10 6h12c0 8-2 14-6 14S10 14 10 6Z"/><path d="M16 20v18M11 38h10"/><path d="M28 6h10l-1 13a4 4 0 0 1-8 0Z"/><path d="M33 23v15M29 38h8"/></sc-if>
+<sc-if value="{{i.plato}}" hint-placeholder-val="{{false}}"><circle cx="24" cy="24" r="14"/><circle cx="24" cy="24" r="9"/><path d="M5 10v8a3 3 0 0 0 3 3v18M5 10v6M8 10v6M11 10v8a3 3 0 0 1-3 3"/><path d="M42 10c-3 2-4 7-4 11h4v18"/></sc-if>
+<sc-if value="{{i.buffet}}" hint-placeholder-val="{{false}}"><path d="M6 28h36"/><path d="M9 28a15 13 0 0 1 30 0"/><path d="M24 12v3M21 12h6"/><path d="M8 28v4h32v-4"/><path d="M12 32l-2 8M36 32l2 8M18 36h12"/></sc-if>
+<sc-if value="{{i.carpa}}" hint-placeholder-val="{{false}}"><path d="M4 38 24 10l20 28"/><path d="M24 10v28M14 38l10-13 10 13"/><path d="M2 38h44"/><path d="M24 10V5"/></sc-if>
+<sc-if value="{{i.luz}}" hint-placeholder-val="{{false}}"><path d="M3 10c7 6 14 8 21 8s14-2 21-8"/><path d="M10 15v4M18 17.5v4M30 17.5v4M38 15v4"/><circle cx="10" cy="22" r="2.5"/><circle cx="18" cy="24.5" r="2.5"/><circle cx="30" cy="24.5" r="2.5"/><circle cx="38" cy="22" r="2.5"/><path d="M14 40h20M24 34v6M20 34h8l-1-6h-6z"/></sc-if>
+<sc-if value="{{i.flor}}" hint-placeholder-val="{{false}}"><path d="M18 31h12l-2 12h-8z"/><path d="M24 31V19"/><circle cx="24" cy="12" r="5"/><circle cx="14" cy="18" r="4"/><circle cx="34" cy="18" r="4"/><path d="M24 24c-3-2-7-2-10-1M24 24c3-2 7-2 10-1"/></sc-if>
+<sc-if value="{{i.arco}}" hint-placeholder-val="{{false}}"><path d="M10 42V22a14 14 0 0 1 28 0v20"/><path d="M5 42h38"/><circle cx="13" cy="14" r="2.5"/><circle cx="24" cy="8" r="2.5"/><circle cx="35" cy="14" r="2.5"/><path d="M15 42V24a9 9 0 0 1 18 0v18"/></sc-if>
+<sc-if value="{{i.mantel}}" hint-placeholder-val="{{false}}"><path d="M6 14h36l-4 26H10z"/><path d="M6 14c3 3 6 3 9 0 3 3 6 3 9 0 3 3 6 3 9 0 3 3 6 3 9 0"/><path d="M18 20l-2 18M30 20l2 18"/></sc-if>
+<sc-if value="{{i.vela}}" hint-placeholder-val="{{false}}"><path d="M24 4c2 3 2 5 0 7-2-2-2-4 0-7Z"/><path d="M14 14c1.5 2 1.5 3.5 0 5-1.5-1.5-1.5-3 0-5ZM34 14c1.5 2 1.5 3.5 0 5-1.5-1.5-1.5-3 0-5Z"/><path d="M22 12h4v8h-4zM12 20h4v6h-4zM32 20h4v6h-4z"/><path d="M14 26c0 5 4 7 10 7s10-2 10-7M24 20v13"/><path d="M24 33v7M17 42h14"/></sc-if>
+</svg>
+</div>
+</sc-if>
+<sc-if value="{{hasTag}}" hint-placeholder-val="{{true}}"><span style="position: absolute; left: 10px; top: 10px; font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: {{tagC}}; background: {{tagBg}}; padding: 4px 8px; border-radius: 999px">{{tag}}</span></sc-if>
+<sc-if value="{{hasCap}}" hint-placeholder-val="{{false}}"><span style="position: absolute; left: 10px; bottom: 10px; max-width: calc(100% - 20px); font-size: 11px; font-weight: 500; color: #FAF8F3; background: rgba(8,8,8,0.62); padding: 5px 10px; border-radius: 999px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{caption}}</span></sc-if>
+</div>
+</x-dc></template>
+<template id="tpl-mobile"><x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+button{font:inherit;color:inherit;cursor:pointer}
+input,select,textarea{font:inherit;color:#171717}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #D4AF37;outline-offset:2px}
+.noscroll{scrollbar-width:none}.noscroll::-webkit-scrollbar{display:none}
+a{color:#8A6A12}
+.gbtn{transition:background-color .2s ease, transform .15s ease}
+.gbtn:hover{background-color:#F5D77B!important}
+.gbtn:active,.obtn:active{transform:scale(.98)}
+.obtn{transition:border-color .2s ease, color .2s ease}
+.obtn:hover{border-color:#D4AF37!important}
+.pcard{transition:transform .3s ease, box-shadow .3s ease}
+.pcard:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(8,8,8,0.08)}
+@keyframes jUp{from{transform:translateY(22px);opacity:0}to{transform:none;opacity:1}}
+@keyframes jFade{from{opacity:0}to{opacity:1}}
+@keyframes jLeft{from{transform:translateX(-100%)}to{transform:none}}
+.reveal{animation:jUp .8s cubic-bezier(.2,.7,.2,1) both}
+@supports (animation-timeline: view()){.reveal{animation-timeline:view();animation-range:entry 0% entry 55%}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; max-width: 560px; margin: 0 auto; height: 100vh; height: 100dvh; position: relative; overflow: hidden; background: #FAF8F3; font-family: Inter, system-ui, sans-serif; color: #171717; font-size: 15px; line-height: 1.55">
+
+<header style="position: absolute; top: 0; left: 0; right: 0; height: 64px; z-index: 20; background: #080808; border-bottom: 1px solid #2A2418; display: flex; align-items: center; justify-content: space-between; padding: 0 8px 0 12px">
+<button type="button" onClick="{{goHome}}" aria-label="Eventos Jiro, ir al inicio" style="border: 0; background: transparent; padding: 0; display: flex; align-items: center; gap: 10px; min-height: 48px">
+<img src="img:logo-eventos-jiro" alt="Logotipo de Eventos Jiro" width="50" height="47" style="width: 50px; height: 47px; object-fit: contain; mix-blend-mode: lighten">
+<span style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1.1"><span style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 17px; letter-spacing: 0.14em; color: #F5D77B">EVENTOS JIRO</span><span style="font-size: 8.5px; letter-spacing: 0.28em; color: #A39B88; font-weight: 600">EL LUJO DEL PRESTIGIO</span></span>
+</button>
+<div style="display: flex; gap: 2px; align-items: center">
+<button type="button" onClick="{{goCotizacion}}" aria-label="Mi cotización, {{listN}} productos" style="width: 44px; height: 44px; border: 0; background: transparent; color: #F5D77B; display: flex; align-items: center; justify-content: center; position: relative">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg>
+<sc-if value="{{hasList}}" hint-placeholder-val="{{false}}"><span style="position: absolute; top: 5px; right: 3px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; background: #D4AF37; color: #080808; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">{{listN}}</span></sc-if>
+</button>
+<button type="button" onClick="{{openMenu}}" aria-label="Abrir menú" aria-expanded="{{menu}}" style="width: 44px; height: 44px; border: 0; background: transparent; color: #FAF8F3; display: flex; align-items: center; justify-content: center">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M8 12h12M4 17h16"/></svg>
+</button>
+</div>
+</header>
+
+<main ref="{{setScroll}}" class="noscroll" style="position: absolute; top: 64px; bottom: 68px; left: 0; right: 0; overflow-y: auto; overflow-x: hidden">
+
+<!-- ================= INICIO ================= -->
+<sc-if value="{{isHome}}" hint-placeholder-val="{{true}}">
+<div>
+<section style="position: relative; height: 600px; background: #080808; color: #FAF8F3; overflow: hidden">
+<dc-import name="Foto" src="img:mesa-verde-dorado" pos="50% 45%" z="1" tag="" caption="" h="600px" r="0px" hint-size="100%,600px"></dc-import>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(8,8,8,0.35) 0%, rgba(8,8,8,0.15) 30%, rgba(8,8,8,0.88) 62%, #080808 100%)"></div>
+<div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 0 22px 28px; animation: jUp .9s ease both">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 10px; letter-spacing: 0.32em; color: #D4AF37; font-weight: 600"><span style="width: 28px; height: 1px; background: #D4AF37"></span>EL LUJO DEL PRESTIGIO</p>
+<h1 style="margin: 12px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; line-height: 1.04; font-weight: 600; letter-spacing: 0.01em; text-transform: uppercase">Los grandes momentos merecen escenarios <span style="color: #F5D77B; font-style: italic; text-transform: none">extraordinarios</span></h1>
+<p style="margin: 14px 0 0; font-size: 14.5px; line-height: 1.6; color: #D9D2C3">Transformamos tus celebraciones en experiencias inolvidables. Organización, decoración y alquiler de mobiliario con el prestigio que tu evento merece.</p>
+<div style="display: flex; flex-direction: column; gap: 10px; margin-top: 20px">
+<button type="button" class="gbtn" onClick="{{goCatalogo}}" style="min-height: 54px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; font-size: 14px; letter-spacing: 0.14em">EXPLORAR CATÁLOGO</button>
+<button type="button" class="obtn" onClick="{{goCotizacion}}" style="min-height: 54px; border: 1px solid #6B5A2A; border-radius: 999px; background: transparent; color: #F5D77B; font-weight: 600; font-size: 14px; letter-spacing: 0.14em">COTIZAR MI EVENTO</button>
+</div>
+</div>
+</section>
+
+<section class="reveal" style="background: #080808; color: #FAF8F3; padding: 30px 22px 38px; text-align: center; border-top: 1px solid #1E1A12">
+<img src="img:logo-eventos-jiro" alt="Eventos Jiro, el lujo del prestigio" width="170" height="160" loading="lazy" style="width: 170px; height: 160px; object-fit: contain; mix-blend-mode: lighten">
+<p style="margin: 14px auto 0; max-width: 300px; font-family: 'Cormorant Garamond', serif; font-size: 21px; line-height: 1.35; color: #EDE6D6">Organización, decoración y alquiler de mobiliario para bodas, cumpleaños y eventos empresariales.</p>
+<div style="display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-top: 18px; font-size: 11px; letter-spacing: 0.14em; color: #D4AF37; font-weight: 600">
+<span style="border: 1px solid #3A3426; border-radius: 999px; padding: 6px 12px">HOTELES</span><span style="border: 1px solid #3A3426; border-radius: 999px; padding: 6px 12px">VILLAS</span><span style="border: 1px solid #3A3426; border-radius: 999px; padding: 6px 12px">RESIDENCIAS</span><span style="border: 1px solid #3A3426; border-radius: 999px; padding: 6px 12px">SALÓN PROPIO</span>
+</div>
+</section>
+
+<section class="reveal" style="padding: 40px 0 8px">
+<div style="padding: 0 22px">
+<p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; color: #8A6A12; font-weight: 700">SERVICIOS</p>
+<h2 style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1.1; font-weight: 600">Cada celebración, a la altura del momento</h2>
+</div>
+<div class="noscroll" style="display: flex; gap: 14px; overflow-x: auto; padding: 18px 22px 8px; scroll-snap-type: x mandatory">
+<sc-for list="{{services}}" as="sv" hint-placeholder-count="3">
+<article class="pcard" style="flex: 0 0 280px; scroll-snap-align: start; background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+<dc-import name="Foto" src="{{sv.img}}" pos="{{sv.pos}}" z="1" tag="" caption="" h="190px" r="0px" hint-size="100%,190px"></dc-import>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 23px; font-weight: 700; line-height: 1.15">{{sv.t}}</h3>
+<p style="margin: 0; font-size: 13.5px; color: #5F5A50; line-height: 1.55">{{sv.d}}</p>
+<a href="{{sv.ask}}" target="_blank" rel="noopener" class="obtn" style="margin-top: auto; min-height: 46px; border: 1px solid #D8CFB8; border-radius: 999px; display: flex; align-items: center; justify-content: center; color: #171717; text-decoration: none; font-weight: 600; font-size: 13px; letter-spacing: 0.06em">Solicitar información</a>
+</div>
+</article>
+</sc-for>
+</div>
+<div style="padding: 6px 22px 0"><button type="button" onClick="{{goServicios}}" style="min-height: 44px; border: 0; background: transparent; padding: 0; color: #8A6A12; font-weight: 700; font-size: 14px">Ver todos los servicios →</button></div>
+</section>
+
+<section class="reveal" style="padding: 36px 0 8px; background: #F3EEE3">
+<div style="padding: 0 22px">
+<p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; color: #8A6A12; font-weight: 700">CATÁLOGO</p>
+<h2 style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1.1; font-weight: 600">Todo para vestir tu evento</h2>
+<p style="margin: 8px 0 0; font-size: 14px; color: #5F5A50">{{totalProducts}} productos en 5 categorías. Precios referenciales, sujetos a cotización.</p>
+</div>
+<div class="noscroll" style="display: flex; gap: 12px; overflow-x: auto; padding: 16px 22px 6px">
+<sc-for list="{{homeCats}}" as="c" hint-placeholder-count="5">
+<button type="button" onClick="{{c.pick}}" style="flex: 0 0 150px; border: 0; padding: 0; background: transparent; text-align: left; display: flex; flex-direction: column; gap: 8px">
+<dc-import name="Foto" src="{{c.img}}" pos="{{c.pos}}" z="{{c.z}}" tag="" caption="" h="150px" r="18px" hint-size="100%,150px"></dc-import>
+<span style="font-weight: 600; font-size: 14px; line-height: 1.25">{{c.label}}</span>
+<span style="font-size: 12px; color: #5F5A50; margin-top: -6px">{{c.count}}</span>
+</button>
+</sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 18px 16px 0">
+<sc-for list="{{featured}}" as="p" hint-placeholder-count="6">
+<article class="pcard" style="background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<button type="button" onClick="{{p.open}}" aria-label="Ver {{p.n}}" style="border: 0; padding: 0; background: transparent; display: block; width: 100%">
+<dc-import name="Foto" src="{{p.img}}" pos="{{p.pos}}" z="{{p.z}}" ico="{{p.ico}}" tag="{{p.tag}}" caption="" h="140px" r="0px" s="46" hint-size="100%,140px"></dc-import>
+</button>
+<div style="padding: 11px 12px 12px; display: flex; flex-direction: column; gap: 3px; flex: 1">
+<h3 style="margin: 0; font-size: 14px; font-weight: 600; line-height: 1.3">{{p.n}}</h3>
+<p style="margin: 2px 0 0; font-size: 13px; font-weight: 700; color: #8A6A12">{{p.price}}</p>
+<p style="margin: 0; font-size: 11px; color: #5F5A50">{{p.u}} · referencial</p>
+<button type="button" class="{{p.addCls}}" onClick="{{p.add}}" style="margin-top: auto; min-height: 44px; border: 0; border-radius: 12px; background: {{p.addBg}}; color: {{p.addFg}}; font-weight: 700; font-size: 12.5px">{{p.addL}}</button>
+</div>
+</article>
+</sc-for>
+</div>
+<div style="padding: 16px 16px 36px"><button type="button" onClick="{{goCatalogo}}" style="width: 100%; min-height: 52px; border: 0; border-radius: 999px; background: #080808; color: #F5D77B; font-weight: 700; letter-spacing: 0.12em; font-size: 13px">VER CATÁLOGO COMPLETO</button></div>
+</section>
+
+<section class="reveal" style="padding: 40px 22px; background: #080808; color: #FAF8F3">
+<p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; color: #D4AF37; font-weight: 700">COTIZACIÓN EN 4 PASOS</p>
+<h2 style="margin: 6px 0 22px; font-family: 'Cormorant Garamond', serif; font-size: 30px; line-height: 1.12; font-weight: 600">Arma tu lista y envíala por WhatsApp</h2>
+<ol style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px">
+<sc-for list="{{steps}}" as="st" hint-placeholder-count="4">
+<li style="display: flex; gap: 16px; align-items: flex-start; padding-bottom: 18px; border-bottom: 1px solid #1E1A12">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 30px; line-height: 1; color: #D4AF37; font-weight: 600; min-width: 40px">{{st.num}}</span>
+<div><h3 style="margin: 2px 0 4px; font-size: 15px; font-weight: 600">{{st.t}}</h3><p style="margin: 0; font-size: 13.5px; color: #B8B0A0; line-height: 1.5">{{st.d}}</p></div>
+</li>
+</sc-for>
+</ol>
+<button type="button" class="gbtn" onClick="{{goCotizacion}}" style="margin-top: 22px; width: 100%; min-height: 54px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; letter-spacing: 0.12em; font-size: 13px">EMPEZAR MI COTIZACIÓN</button>
+</section>
+
+<section class="reveal" style="padding: 40px 16px 8px">
+<div style="padding: 0 6px; display: flex; justify-content: space-between; align-items: flex-end">
+<div><p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; color: #8A6A12; font-weight: 700">GALERÍA</p><h2 style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1.1; font-weight: 600">Nuestros montajes</h2></div>
+<button type="button" onClick="{{goGaleria}}" style="min-height: 44px; border: 0; background: transparent; color: #8A6A12; font-weight: 700; font-size: 14px">Ver todo</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 16px">
+<sc-for list="{{homeGallery}}" as="g" hint-placeholder-count="5">
+<button type="button" onClick="{{g.open}}" aria-label="Ampliar {{g.t}}" style="border: 0; padding: 0; background: transparent">
+<dc-import name="Foto" src="{{g.img}}" tag="" caption="" h="{{g.h}}" r="16px" hint-size="100%,170px"></dc-import>
+</button>
+</sc-for>
+</div>
+</section>
+
+<section class="reveal" style="margin: 36px 16px 0; border-radius: 26px; overflow: hidden; background: #080808; color: #FAF8F3">
+<dc-import name="Foto" src="img:salon-jiro-sillas-azules" pos="50% 55%" z="1" tag="Foto real" caption="" h="300px" r="0px" hint-size="100%,300px"></dc-import>
+<div style="padding: 22px 22px 26px">
+<p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; color: #D4AF37; font-weight: 700">NUESTRO SALÓN</p>
+<div style="display: flex; align-items: baseline; gap: 12px; margin-top: 8px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 64px; line-height: 0.9; color: #F5D77B; font-weight: 600">110</span><span style="font-size: 14px; color: #D9D2C3; line-height: 1.3">personas de<br>capacidad</span></div>
+<p style="margin: 14px 0 0; font-size: 14.5px; color: #D9D2C3; line-height: 1.6">Un ambiente elegante y confortable, ideal para celebraciones sociales y empresariales.</p>
+<button type="button" class="gbtn" onClick="{{goSalon}}" style="margin-top: 18px; width: 100%; min-height: 52px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; letter-spacing: 0.1em; font-size: 13px">CONOCER EL SALÓN</button>
+</div>
+</section>
+
+<section class="reveal" style="padding: 40px 22px 8px">
+<p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; color: #8A6A12; font-weight: 700">NOSOTROS</p>
+<p style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 23px; line-height: 1.4; color: #171717">“Creemos que cada celebración merece una presentación extraordinaria.”</p>
+<button type="button" onClick="{{goNosotros}}" style="margin-top: 8px; min-height: 44px; border: 0; background: transparent; padding: 0; color: #8A6A12; font-weight: 700; font-size: 14px">Conoce Eventos Jiro →</button>
+</section>
+
+<section class="reveal" style="margin: 28px 16px 0; padding: 26px 22px; border-radius: 26px; background: #171717; color: #FAF8F3; text-align: center">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 28px; line-height: 1.15; font-weight: 600">¿Tienes una fecha en mente?</h2>
+<p style="margin: 10px 0 18px; font-size: 14px; color: #D9D2C3">Escríbenos y diseñamos juntos el montaje de tu evento.</p>
+<a href="{{waGeneral}}" target="_blank" rel="noopener" class="gbtn" style="min-height: 54px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-weight: 700; letter-spacing: 0.06em">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.3 18.7Z"/><path d="M9 10.5c.5 2 2 3.5 4 4l1.2-1.2 1.8.8-.4 1.6c-3.5 0-6.8-3.3-6.8-6.8l1.6-.4.8 1.8Z"/></svg>WhatsApp 809-847-4966</a>
+<a href="{{waGeneral2}}" target="_blank" rel="noopener" class="obtn" style="margin-top: 10px; min-height: 50px; border-radius: 999px; border: 1px solid #3A3426; color: #F5D77B; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 600">WhatsApp 849-377-0100</a>
+</section>
+
+<footer style="margin-top: 36px; background: #080808; color: #B8B0A0; padding: 34px 22px 28px; font-size: 14px">
+<div style="display: flex; align-items: center; gap: 12px">
+<img src="img:logo-eventos-jiro" alt="Eventos Jiro" width="64" height="60" loading="lazy" style="width: 64px; height: 60px; object-fit: contain; mix-blend-mode: lighten">
+<div><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 20px; letter-spacing: 0.12em; color: #F5D77B">EVENTOS JIRO</p><p style="margin: 0; font-size: 10px; letter-spacing: 0.28em; color: #A39B88">EL LUJO DEL PRESTIGIO</p></div>
+</div>
+<p style="margin: 16px 0 22px; line-height: 1.6">Organización, decoración, montaje y alquiler de mobiliario y equipos para eventos en República Dominicana.</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px">
+<nav aria-label="Pie de página" style="display: flex; flex-direction: column">
+<p style="margin: 0 0 6px; color: #FAF8F3; font-weight: 600">Explorar</p>
+<sc-for list="{{navItems}}" as="ni" hint-placeholder-count="7"><button type="button" onClick="{{ni.go}}" style="border: 0; background: transparent; color: #B8B0A0; text-align: left; padding: 0; min-height: 34px">{{ni.label}}</button></sc-for>
+</nav>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0 0 6px; color: #FAF8F3; font-weight: 600">Contacto</p>
+<a href="tel:+18098474966" style="color: #B8B0A0; text-decoration: none; min-height: 28px">809-847-4966</a>
+<a href="tel:+18493770100" style="color: #B8B0A0; text-decoration: none; min-height: 28px">849-377-0100</a>
+<a href="https://www.instagram.com/jiroeventos/" target="_blank" rel="noopener" style="color: #D4AF37; text-decoration: none; min-height: 28px">@jiroeventos</a>
+<p style="margin: 10px 0 0; color: #FAF8F3; font-weight: 600">Servicios</p>
+<span>Bodas · Cumpleaños</span><span>Corporativos · Decoración</span><span>Mobiliario · Buffet</span>
+</div>
+</div>
+<p style="margin: 26px 0 0; padding-top: 18px; border-top: 1px solid #1E1A12; font-size: 12px; color: #8C8576">© 2027 Eventos Jiro. Todos los derechos reservados. Precios referenciales en RD$, sujetos a cotización.</p>
+</footer>
+</div>
+</sc-if>
+
+<!-- ================= SERVICIOS ================= -->
+<sc-if value="{{isServicios}}" hint-placeholder-val="{{false}}">
+<div style="padding: 26px 0 32px">
+<div style="padding: 0 22px">
+<p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; color: #8A6A12; font-weight: 700">SERVICIOS</p>
+<h1 style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1.05; font-weight: 600">Organización, decoración y montaje</h1>
+<p style="margin: 10px 0 0; font-size: 14.5px; color: #5F5A50">Montamos en hoteles, villas, residencias, espacios privados y en nuestro propio salón.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px; padding: 22px 16px 0">
+<sc-for list="{{services}}" as="sv" hint-placeholder-count="6">
+<article class="reveal" style="background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 24px; overflow: hidden">
+<dc-import name="Foto" src="{{sv.img}}" pos="{{sv.pos}}" z="1" tag="" caption="" h="210px" r="0px" hint-size="100%,210px"></dc-import>
+<div style="padding: 18px 20px 20px">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 700; line-height: 1.1">{{sv.t}}</h2>
+<p style="margin: 8px 0 16px; font-size: 14px; color: #5F5A50; line-height: 1.6">{{sv.d}}</p>
+<div style="display: flex; gap: 8px">
+<a href="{{sv.ask}}" target="_blank" rel="noopener" class="gbtn" style="flex: 1; min-height: 48px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700; font-size: 13px">Solicitar información</a>
+<button type="button" class="obtn" onClick="{{sv.cot}}" style="flex: 1; min-height: 48px; border: 1px solid #D8CFB8; border-radius: 999px; background: transparent; font-weight: 600; font-size: 13px">Cotizar</button>
+</div>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</sc-if>
+
+<!-- ================= CATÁLOGO ================= -->
+<sc-if value="{{isCatalogo}}" hint-placeholder-val="{{false}}">
+<div style="padding: 22px 0 32px">
+<div style="padding: 0 20px">
+<p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; color: #8A6A12; font-weight: 700">CATÁLOGO DE ALQUILER</p>
+<h1 style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; line-height: 1.05; font-weight: 600">Mobiliario y equipos</h1>
+<form role="search" onSubmit="{{doSearch}}" style="margin-top: 14px; display: flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1px solid #E3DAC6; border-radius: 999px; padding: 0 6px 0 16px; height: 52px">
+<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#5F5A50" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input type="search" aria-label="Buscar productos" placeholder="Sillas, copas, chafing…" value="{{q}}" onChange="{{onQ}}" style="flex: 1; min-width: 0; border: 0; background: transparent; font-size: 16px; height: 44px">
+<sc-if value="{{hasQ}}" hint-placeholder-val="{{false}}"><button type="button" aria-label="Borrar búsqueda" onClick="{{clearQ}}" style="width: 44px; height: 44px; border: 0; background: transparent; font-size: 20px; color: #5F5A50">×</button></sc-if>
+</form>
+</div>
+<div class="noscroll" style="display: flex; gap: 8px; overflow-x: auto; padding: 14px 20px 2px">
+<sc-for list="{{catChips}}" as="ch" hint-placeholder-count="6">
+<button type="button" onClick="{{ch.pick}}" aria-pressed="{{ch.on}}" style="flex: 0 0 auto; min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid {{ch.bd}}; background: {{ch.bg}}; color: {{ch.fg}}; font-size: 13px; font-weight: 600">{{ch.label}}</button>
+</sc-for>
+</div>
+<div style="display: flex; gap: 10px; align-items: center; justify-content: space-between; padding: 12px 20px 0">
+<span style="font-size: 13px; color: #5F5A50">{{resultText}}</span>
+<button type="button" onClick="{{openSheet}}" style="min-height: 42px; padding: 0 14px; border: 1px solid #D8CFB8; border-radius: 999px; background: #FFFFFF; display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 13px">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>{{filterBtn}}</button>
+</div>
+<sc-if value="{{hasResults}}" hint-placeholder-val="{{true}}">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; padding: 14px 16px 0">
+<sc-for list="{{results}}" as="p" hint-placeholder-count="6">
+<article class="pcard" style="background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; animation: jFade .3s ease">
+<button type="button" onClick="{{p.open}}" aria-label="Ver detalles de {{p.n}}" style="border: 0; padding: 0; background: transparent; display: block; width: 100%">
+<dc-import name="Foto" src="{{p.img}}" pos="{{p.pos}}" z="{{p.z}}" ico="{{p.ico}}" tag="{{p.tag}}" caption="" h="140px" r="0px" s="46" hint-size="100%,140px"></dc-import>
+</button>
+<div style="padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 3px; flex: 1">
+<span style="font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #8A6A12; font-weight: 700">{{p.cl}}</span>
+<h3 style="margin: 0; font-size: 14px; font-weight: 600; line-height: 1.3">{{p.n}}</h3>
+<p style="margin: 2px 0 0; font-size: 13px; font-weight: 700">{{p.price}}</p>
+<p style="margin: 0; font-size: 11px; color: #5F5A50">{{p.u}} · referencial</p>
+<div style="margin-top: auto; padding-top: 8px; display: flex; flex-direction: column; gap: 6px">
+<button type="button" class="{{p.addCls}}" onClick="{{p.add}}" style="min-height: 44px; border: 0; border-radius: 12px; background: {{p.addBg}}; color: {{p.addFg}}; font-weight: 700; font-size: 12.5px">{{p.addL}}</button>
+<a href="{{p.ask}}" target="_blank" rel="noopener" style="min-height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 12px; color: #171717; text-decoration: none; font-weight: 600; font-size: 12.5px; border: 1px solid #ECE4D2">Disponibilidad</a>
+</div>
+</div>
+</article>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{noResults}}" hint-placeholder-val="{{false}}">
+<div style="margin: 24px 20px 0; padding: 32px 22px; border: 1px dashed #D8CFB8; border-radius: 22px; text-align: center">
+<h2 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600">No encontramos productos</h2>
+<p style="margin: 0 0 18px; font-size: 14px; color: #5F5A50">Prueba con otra palabra o pregúntanos por WhatsApp: también conseguimos piezas especiales.</p>
+<button type="button" onClick="{{clearAll}}" style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; background: #080808; color: #F5D77B; font-weight: 700">Limpiar filtros</button>
+</div>
+</sc-if>
+<p style="margin: 22px 20px 0; font-size: 12px; color: #5F5A50; line-height: 1.55">Los productos marcados como «Imagen ilustrativa» son ejemplos de demostración. Precios referenciales en RD$, sujetos a cotización; la disponibilidad se confirma por WhatsApp.</p>
+</div>
+</sc-if>
+
+<!-- ================= DETALLE ================= -->
+<sc-if value="{{isDetalle}}" hint-placeholder-val="{{false}}">
+<div style="padding-bottom: 32px">
+<div style="padding: 6px 12px 0"><button type="button" onClick="{{goCatalogo}}" style="min-height: 44px; border: 0; background: transparent; display: flex; align-items: center; gap: 4px; font-weight: 600; font-size: 14px; color: #5F5A50"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>Catálogo</button></div>
+<div style="padding: 0 16px">
+<dc-import name="Foto" src="{{dt.main.src}}" pos="{{dt.main.pos}}" z="{{dt.main.z}}" ico="{{dt.main.ico}}" tag="{{dt.main.tag}}" caption="" h="320px" r="24px" s="96" hint-size="100%,320px"></dc-import>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 10px">
+<sc-for list="{{dt.thumbs}}" as="th" hint-placeholder-count="2">
+<button type="button" onClick="{{th.pick}}" aria-label="Ver {{th.cap}}" aria-pressed="{{th.on}}" style="padding: 0; border: 2px solid {{th.bd}}; border-radius: 16px; overflow: hidden; background: transparent; text-align: left">
+<dc-import name="Foto" src="{{th.src}}" pos="{{th.pos}}" z="{{th.z}}" ico="{{th.ico}}" tag="" caption="{{th.cap}}" h="84px" r="0px" s="30" hint-size="100%,84px"></dc-import>
+</button>
+</sc-for>
+</div>
+</div>
+<div style="padding: 22px 22px 0">
+<p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #8A6A12; font-weight: 700">{{dt.cl}}</p>
+<h1 style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; line-height: 1.05; font-weight: 600">{{dt.n}}</h1>
+<p style="margin: 10px 0 0; font-size: 22px; font-weight: 700">{{dt.price}} <span style="font-size: 13px; font-weight: 500; color: #5F5A50">{{dt.u}}</span></p>
+<p style="margin: 2px 0 0; font-size: 12px; color: #5F5A50">Precio referencial por evento, sujeto a cotización.</p>
+<sc-if value="{{dt.hasStock}}" hint-placeholder-val="{{false}}"><p style="margin: 10px 0 0; display: inline-block; font-size: 12px; font-weight: 600; color: #080808; background: #F5D77B; padding: 4px 12px; border-radius: 999px">{{dt.stock}}</p></sc-if>
+<p style="margin: 14px 0 0; font-size: 15px; color: #3A362E; line-height: 1.65">{{dt.d}}</p>
+<p style="margin: 10px 0 0; font-size: 12.5px; color: #5F5A50; line-height: 1.5; padding: 10px 12px; background: #F3EEE3; border-radius: 12px">{{dt.tagNote}}</p>
+<div style="margin-top: 20px; padding: 18px; background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 22px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<span style="font-size: 14px; font-weight: 600">Cantidad<span style="display: block; font-size: 12px; font-weight: 400; color: #5F5A50">mínimo sugerido {{dt.min}}</span></span>
+<div style="display: flex; align-items: center; border: 1px solid #D8CFB8; border-radius: 999px">
+<button type="button" aria-label="Restar uno" onClick="{{qtyDec}}" style="width: 46px; height: 46px; border: 0; background: transparent; font-size: 20px">−</button>
+<input type="number" inputmode="numeric" min="1" aria-label="Cantidad" value="{{qty}}" onChange="{{onQty}}" style="width: 58px; height: 46px; border: 0; background: transparent; text-align: center; font-size: 17px; font-weight: 700">
+<button type="button" aria-label="Sumar uno" onClick="{{qtyInc}}" style="width: 46px; height: 46px; border: 0; background: transparent; font-size: 20px">+</button>
+</div>
+</div>
+<p style="margin: 0; font-size: 13px; color: #5F5A50">{{dt.ref}}</p>
+<button type="button" class="gbtn" onClick="{{addDetail}}" style="min-height: 54px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; letter-spacing: 0.08em">AGREGAR A COTIZACIÓN</button>
+<a href="{{dt.ask}}" target="_blank" rel="noopener" class="obtn" style="min-height: 50px; border: 1px solid #D8CFB8; border-radius: 999px; display: flex; align-items: center; justify-content: center; color: #171717; text-decoration: none; font-weight: 600">Consultar disponibilidad</a>
+</div>
+<h2 style="margin: 26px 0 10px; font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600">Detalles del alquiler</h2>
+<ul style="margin: 0; padding: 0 0 0 18px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #3A362E; line-height: 1.55">
+<li>Precio referencial por evento, sujeto a cotización final.</li>
+<li>La disponibilidad depende de la fecha y se confirma por WhatsApp.</li>
+<li>Transporte, montaje y desmontaje se cotizan según la ubicación.</li>
+</ul>
+</div>
+<section style="padding: 26px 0 0">
+<h2 style="margin: 0 22px 12px; font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600">Combínalo con</h2>
+<div class="noscroll" style="display: flex; gap: 12px; overflow-x: auto; padding: 0 22px 6px">
+<sc-for list="{{related}}" as="p" hint-placeholder-count="3">
+<button type="button" onClick="{{p.open}}" class="pcard" style="flex: 0 0 160px; border: 1px solid #ECE4D2; border-radius: 16px; overflow: hidden; background: #FFFFFF; padding: 0; text-align: left; display: flex; flex-direction: column">
+<dc-import name="Foto" src="{{p.img}}" pos="{{p.pos}}" z="{{p.z}}" ico="{{p.ico}}" tag="" caption="" h="110px" r="0px" s="38" hint-size="100%,110px"></dc-import>
+<span style="padding: 10px 12px 2px; font-size: 13px; font-weight: 600; line-height: 1.3">{{p.n}}</span>
+<span style="padding: 0 12px 12px; font-size: 12.5px; font-weight: 700; color: #8A6A12">{{p.price}}</span>
+</button>
+</sc-for>
+</div>
+</section>
+</div>
+</sc-if>
+
+<!-- ================= COTIZACIÓN ================= -->
+<sc-if value="{{isCotizacion}}" hint-placeholder-val="{{false}}">
+<div style="padding: 22px 0 32px">
+<div style="padding: 0 20px">
+<p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; color: #8A6A12; font-weight: 700">SOLICITUD DE COTIZACIÓN</p>
+<h1 style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; line-height: 1.05; font-weight: 600">Tu lista de cotización</h1>
+<p style="margin: 8px 0 0; font-size: 14px; color: #5F5A50">Revisa tus productos, cuéntanos de tu evento y envíalo por WhatsApp. Nada queda reservado hasta que te confirmemos.</p>
+</div>
+<sc-if value="{{listEmpty}}" hint-placeholder-val="{{true}}">
+<div style="margin: 18px 16px 0; padding: 24px 20px; border: 1px dashed #D8CFB8; border-radius: 22px; text-align: center">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600">Aún no agregaste productos</p>
+<p style="margin: 6px 0 14px; font-size: 13.5px; color: #5F5A50">Puedes armar tu lista desde el catálogo o describir lo que necesitas en comentarios.</p>
+<button type="button" onClick="{{goCatalogo}}" style="min-height: 48px; padding: 0 22px; border: 0; border-radius: 999px; background: #080808; color: #F5D77B; font-weight: 700">Explorar catálogo</button>
+</div>
+</sc-if>
+<sc-if value="{{hasList}}" hint-placeholder-val="{{false}}">
+<div>
+<ul style="list-style: none; margin: 14px 0 0; padding: 0 16px">
+<sc-for list="{{lines}}" as="l" hint-placeholder-count="3">
+<li style="display: flex; gap: 12px; padding: 14px 0; border-bottom: 1px solid #ECE4D2">
+<button type="button" onClick="{{l.open}}" aria-label="Ver {{l.n}}" style="flex: 0 0 72px; padding: 0; border: 0; background: transparent"><dc-import name="Foto" src="{{l.img}}" pos="{{l.pos}}" z="{{l.z}}" ico="{{l.ico}}" tag="" caption="" h="72px" r="14px" s="26" hint-size="72px,72px"></dc-import></button>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px">
+<div style="display: flex; justify-content: space-between; gap: 6px"><h3 style="margin: 0; font-size: 14px; font-weight: 600; line-height: 1.3">{{l.n}}</h3><button type="button" onClick="{{l.remove}}" aria-label="Quitar {{l.n}}" style="flex: 0 0 36px; width: 36px; height: 36px; margin: -6px -6px 0 0; border: 0; background: transparent; color: #5F5A50; font-size: 20px">×</button></div>
+<span style="font-size: 12px; color: #5F5A50">{{l.unit}}</span>
+<div style="display: flex; align-items: center; justify-content: space-between; margin-top: 4px">
+<div style="display: flex; align-items: center; border: 1px solid #D8CFB8; border-radius: 999px">
+<button type="button" aria-label="Restar uno" onClick="{{l.dec}}" style="width: 40px; height: 40px; border: 0; background: transparent; font-size: 18px">−</button>
+<input type="number" min="1" aria-label="Cantidad de {{l.n}}" value="{{l.qty}}" onChange="{{l.onQty}}" style="width: 50px; height: 40px; border: 0; background: transparent; text-align: center; font-weight: 700; font-size: 15px">
+<button type="button" aria-label="Sumar uno" onClick="{{l.inc}}" style="width: 40px; height: 40px; border: 0; background: transparent; font-size: 18px">+</button>
+</div>
+<span style="font-weight: 700; font-size: 13.5px">{{l.total}}</span>
+</div>
+</div>
+</li>
+</sc-for>
+</ul>
+<div style="margin: 14px 16px 0; padding: 14px 16px; border-radius: 16px; background: #080808; color: #FAF8F3; display: flex; justify-content: space-between; align-items: center; gap: 10px">
+<span style="font-size: 12.5px; color: #B8B0A0; line-height: 1.4">{{pieces}} piezas · referencia sin transporte ni montaje</span>
+<span style="font-weight: 700; color: #F5D77B; white-space: nowrap">{{refTotal}}</span>
+</div>
+<div style="padding: 6px 16px 0; display: flex; justify-content: space-between"><button type="button" onClick="{{goCatalogo}}" style="min-height: 44px; border: 0; background: transparent; padding: 0; color: #8A6A12; font-weight: 600; font-size: 14px">+ Agregar más</button><button type="button" onClick="{{emptyList}}" style="min-height: 44px; border: 0; background: transparent; padding: 0; color: #B3261E; font-weight: 600; font-size: 14px">Vaciar lista</button></div>
+</div>
+</sc-if>
+
+<sc-if value="{{notReady}}" hint-placeholder-val="{{true}}">
+<form onSubmit="{{prepare}}" style="margin: 18px 16px 0; padding: 20px 18px; background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 24px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600">Detalles del evento</h2>
+<sc-if value="{{erB.items}}" hint-placeholder-val="{{false}}"><p role="alert" style="margin: 0; padding: 10px 12px; border-radius: 12px; background: #FBE9E7; color: #B3261E; font-size: 13px">{{er.items}}</p></sc-if>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Tipo de celebración *
+<select value="{{f.tipo}}" onChange="{{on.tipo}}" style="min-height: 50px; border: 1px solid {{bd.tipo}}; border-radius: 14px; padding: 0 12px; font-size: 16px; font-weight: 400; background: #FFFFFF">
+<option value="">Selecciona una opción</option>
+<option value="Boda">Boda</option>
+<option value="Cumpleaños">Cumpleaños</option>
+<option value="Quinceañero">Quinceañero</option>
+<option value="Baby shower">Baby shower</option>
+<option value="Graduación">Graduación</option>
+<option value="Evento corporativo">Evento corporativo</option>
+<option value="Cena privada">Cena privada</option>
+<option value="Decoración">Decoración</option>
+<option value="Alquiler de mobiliario">Alquiler de mobiliario</option>
+<option value="Buffet">Buffet</option>
+<option value="Otro">Otro</option>
+</select>
+<sc-if value="{{erB.tipo}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{er.tipo}}</span></sc-if></label>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Fecha *
+<input type="date" value="{{f.fecha}}" onChange="{{on.fecha}}" style="min-height: 50px; border: 1px solid {{bd.fecha}}; border-radius: 14px; padding: 0 10px; font-size: 15px; font-weight: 400; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Invitados
+<input type="number" inputmode="numeric" min="1" value="{{f.inv}}" onChange="{{on.inv}}" placeholder="100" style="min-height: 50px; border: 1px solid #D8CFB8; border-radius: 14px; padding: 0 12px; font-size: 16px; font-weight: 400"></label>
+</div>
+<sc-if value="{{erB.fecha}}" hint-placeholder-val="{{false}}"><span role="alert" style="margin-top: -8px; font-size: 13px; color: #B3261E; font-weight: 500">{{er.fecha}}</span></sc-if>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Provincia
+<select value="{{f.prov}}" onChange="{{on.prov}}" style="min-height: 50px; border: 1px solid #D8CFB8; border-radius: 14px; padding: 0 12px; font-size: 16px; font-weight: 400; background: #FFFFFF">
+<option value="Santo Domingo">Santo Domingo</option>
+<option value="Distrito Nacional">Distrito Nacional</option>
+<option value="Santiago">Santiago</option>
+<option value="La Altagracia (Punta Cana)">La Altagracia (Punta Cana)</option>
+<option value="La Romana">La Romana</option>
+<option value="San Pedro de Macorís">San Pedro de Macorís</option>
+<option value="San Cristóbal">San Cristóbal</option>
+<option value="La Vega">La Vega</option>
+<option value="Puerto Plata">Puerto Plata</option>
+<option value="Otra provincia">Otra provincia</option>
+</select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Lugar del evento *
+<input type="text" value="{{f.ubic}}" onChange="{{on.ubic}}" placeholder="Hotel, villa, residencia o sector" style="min-height: 50px; border: 1px solid {{bd.ubic}}; border-radius: 14px; padding: 0 14px; font-size: 16px; font-weight: 400">
+<sc-if value="{{erB.ubic}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{er.ubic}}</span></sc-if></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Tu nombre *
+<input type="text" autocomplete="name" value="{{f.nombre}}" onChange="{{on.nombre}}" placeholder="Nombre y apellido" style="min-height: 50px; border: 1px solid {{bd.nombre}}; border-radius: 14px; padding: 0 14px; font-size: 16px; font-weight: 400">
+<sc-if value="{{erB.nombre}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{er.nombre}}</span></sc-if></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Comentarios
+<textarea rows="3" value="{{f.notas}}" onChange="{{on.notas}}" placeholder="Colores, temática, horario de montaje…" style="border: 1px solid #D8CFB8; border-radius: 14px; padding: 12px 14px; font-size: 16px; font-weight: 400; resize: vertical"></textarea></label>
+<button type="submit" class="gbtn" style="min-height: 56px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; letter-spacing: 0.08em">PREPARAR MENSAJE DE WHATSAPP</button>
+</form>
+</sc-if>
+<sc-if value="{{ready}}" hint-placeholder-val="{{false}}">
+<div style="margin: 18px 16px 0; padding: 20px 18px; background: #080808; color: #FAF8F3; border-radius: 24px; animation: jUp .35s ease">
+<p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; color: #D4AF37; font-weight: 700">LISTO PARA ENVIAR</p>
+<h2 style="margin: 6px 0 12px; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600">Revisa tu mensaje</h2>
+<p style="margin: 0; padding: 14px; border-radius: 14px; background: #171717; color: #D9D2C3; font-size: 13px; line-height: 1.6; white-space: pre-line">{{quotePreview}}</p>
+<a href="{{waQuote}}" target="_blank" rel="noopener" class="gbtn" style="margin-top: 14px; min-height: 56px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-weight: 700; letter-spacing: 0.04em">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.3 18.7Z"/></svg>Enviar al 809-847-4966</a>
+<a href="{{waQuote2}}" target="_blank" rel="noopener" class="obtn" style="margin-top: 10px; min-height: 50px; border-radius: 999px; border: 1px solid #3A3426; color: #F5D77B; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 600">Enviar al 849-377-0100</a>
+<button type="button" onClick="{{editQuote}}" style="margin-top: 8px; width: 100%; min-height: 44px; border: 0; background: transparent; color: #B8B0A0; font-weight: 600">Editar detalles</button>
+<p style="margin: 6px 0 0; font-size: 12px; color: #8C8576; text-align: center">Se abrirá WhatsApp con el mensaje escrito. Nada queda reservado hasta que Eventos Jiro confirme.</p>
+</div>
+</sc-if>
+</div>
+</sc-if>
+
+<!-- ================= GALERÍA ================= -->
+<sc-if value="{{isGaleria}}" hint-placeholder-val="{{false}}">
+<div style="padding: 22px 0 32px">
+<div style="padding: 0 20px">
+<p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; color: #8A6A12; font-weight: 700">GALERÍA</p>
+<h1 style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; line-height: 1.05; font-weight: 600">Montajes que hablan por sí solos</h1>
+<p style="margin: 8px 0 0; font-size: 13.5px; color: #5F5A50">Toca una imagen para ampliarla.</p>
+</div>
+<div class="noscroll" style="display: flex; gap: 8px; overflow-x: auto; padding: 14px 20px 2px">
+<sc-for list="{{gChips}}" as="ch" hint-placeholder-count="6">
+<button type="button" onClick="{{ch.pick}}" aria-pressed="{{ch.on}}" style="flex: 0 0 auto; min-height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid {{ch.bd}}; background: {{ch.bg}}; color: {{ch.fg}}; font-size: 13px; font-weight: 600">{{ch.label}}</button>
+</sc-for>
+</div>
+<div style="display: flex; gap: 10px; padding: 14px 16px 0; align-items: flex-start">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{gCol1}}" as="g" hint-placeholder-count="3">
+<button type="button" onClick="{{g.open}}" aria-label="Ampliar {{g.t}}" style="border: 0; padding: 0; background: transparent; text-align: left; display: flex; flex-direction: column; gap: 6px; animation: jFade .35s ease">
+<dc-import name="Foto" src="{{g.img}}" ico="{{g.ico}}" tag="{{g.tag}}" caption="" h="{{g.h}}" r="16px" s="40" hint-size="100%,180px"></dc-import>
+<span style="font-size: 12.5px; font-weight: 600; line-height: 1.3">{{g.t}}</span>
+</button>
+</sc-for>
+</div>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{gCol2}}" as="g" hint-placeholder-count="3">
+<button type="button" onClick="{{g.open}}" aria-label="Ampliar {{g.t}}" style="border: 0; padding: 0; background: transparent; text-align: left; display: flex; flex-direction: column; gap: 6px; animation: jFade .35s ease">
+<dc-import name="Foto" src="{{g.img}}" ico="{{g.ico}}" tag="{{g.tag}}" caption="" h="{{g.h}}" r="16px" s="40" hint-size="100%,180px"></dc-import>
+<span style="font-size: 12.5px; font-weight: 600; line-height: 1.3">{{g.t}}</span>
+</button>
+</sc-for>
+</div>
+</div>
+<sc-if value="{{noGallery}}" hint-placeholder-val="{{false}}"><p style="margin: 20px; text-align: center; color: #5F5A50">Pronto agregaremos fotos de esta categoría.</p></sc-if>
+<a href="https://www.instagram.com/jiroeventos/" target="_blank" rel="noopener" class="obtn" style="margin: 20px 16px 0; min-height: 52px; border: 1px solid #D8CFB8; border-radius: 999px; display: flex; align-items: center; justify-content: center; color: #171717; text-decoration: none; font-weight: 600">Más montajes en Instagram @jiroeventos</a>
+</div>
+</sc-if>
+
+<!-- ================= SALÓN ================= -->
+<sc-if value="{{isSalon}}" hint-placeholder-val="{{false}}">
+<div style="padding-bottom: 32px">
+<section style="background: #080808; color: #FAF8F3; padding: 0 0 28px">
+<dc-import name="Foto" src="img:salon-jiro-sillas-azules" pos="50% 55%" z="1" tag="Foto real" caption="" h="420px" r="0px" hint-size="100%,420px"></dc-import>
+<div style="padding: 22px 22px 0">
+<p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; color: #D4AF37; font-weight: 700">NUESTRO SALÓN DE EVENTOS</p>
+<h1 style="margin: 8px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1.05; font-weight: 600">Un espacio propio para tus celebraciones</h1>
+<p style="margin: 12px 0 0; font-size: 14.5px; color: #D9D2C3; line-height: 1.65">Un ambiente elegante y confortable, ideal para celebraciones sociales y empresariales, con el montaje y la decoración de Eventos Jiro.</p>
+</div>
+</section>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 18px 16px 0">
+<div style="padding: 18px; border-radius: 20px; background: #FFFFFF; border: 1px solid #ECE4D2"><span style="display: block; font-family: 'Cormorant Garamond', serif; font-size: 44px; line-height: 1; color: #8A6A12; font-weight: 600">110</span><span style="font-size: 13px; color: #5F5A50">personas de capacidad</span></div>
+<div style="padding: 18px; border-radius: 20px; background: #FFFFFF; border: 1px solid #ECE4D2"><span style="display: block; font-family: 'Cormorant Garamond', serif; font-size: 22px; line-height: 1.15; font-weight: 600">Social y empresarial</span><span style="font-size: 13px; color: #5F5A50">bodas, cumpleaños, reuniones</span></div>
+</div>
+<div style="padding: 10px 16px 0"><dc-import name="Foto" src="img:salon-jiro" pos="50% 50%" z="1" tag="Foto real" caption="Montaje de ceremonia en el salón" h="300px" r="20px" hint-size="100%,300px"></dc-import></div>
+<div style="padding: 18px 16px 0; display: flex; flex-direction: column; gap: 10px">
+<a href="{{waSalon}}" target="_blank" rel="noopener" class="gbtn" style="min-height: 56px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700; letter-spacing: 0.06em">Solicitar información del salón</a>
+<button type="button" class="obtn" onClick="{{addSalon}}" style="min-height: 52px; border: 1px solid #D8CFB8; border-radius: 999px; background: transparent; font-weight: 600">Incluir el salón en mi cotización</button>
+<p style="margin: 4px 4px 0; font-size: 12.5px; color: #5F5A50; line-height: 1.5">Dirección, tarifas y fechas disponibles se comparten al solicitar información.</p>
+</div>
+</div>
+</sc-if>
+
+<!-- ================= NOSOTROS ================= -->
+<sc-if value="{{isNosotros}}" hint-placeholder-val="{{false}}">
+<div style="padding: 26px 0 32px">
+<div style="padding: 0 22px">
+<p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; color: #8A6A12; font-weight: 700">SOBRE NOSOTROS</p>
+<h1 style="margin: 8px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1.05; font-weight: 600">El lujo del prestigio, en cada detalle</h1>
+<p style="margin: 16px 0 0; font-size: 15.5px; color: #3A362E; line-height: 1.75">En EVENTOS JIRO creemos que cada celebración merece una presentación extraordinaria. Somos especialistas en organización, decoración, montaje y alquiler de mobiliario y equipos para eventos. Trabajamos para convertir cada ocasión en una experiencia memorable, cuidando cada detalle con elegancia, compromiso y profesionalismo.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 22px 16px 0">
+<dc-import name="Foto" src="img:detalle-logo-jiro" tag="" caption="" h="200px" r="18px" hint-size="100%,200px"></dc-import>
+<dc-import name="Foto" src="img:decoracion-boho" tag="" caption="" h="200px" r="18px" hint-size="100%,200px"></dc-import>
+</div>
+<div style="padding: 22px 16px 0; display: flex; flex-direction: column; gap: 10px">
+<div style="padding: 18px 20px; border-radius: 20px; background: #080808; color: #FAF8F3"><h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 24px; color: #F5D77B; font-weight: 600">Elegancia</h2><p style="margin: 4px 0 0; font-size: 14px; color: #D9D2C3">Montajes cuidados, con piezas escogidas para cada estilo.</p></div>
+<div style="padding: 18px 20px; border-radius: 20px; background: #FFFFFF; border: 1px solid #ECE4D2"><h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600">Compromiso</h2><p style="margin: 4px 0 0; font-size: 14px; color: #5F5A50">Cada evento se trata como si fuera el más importante.</p></div>
+<div style="padding: 18px 20px; border-radius: 20px; background: #FFFFFF; border: 1px solid #ECE4D2"><h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600">Profesionalismo</h2><p style="margin: 4px 0 0; font-size: 14px; color: #5F5A50">Organización, montaje y servicio con atención al detalle.</p></div>
+</div>
+<div style="padding: 20px 16px 0"><button type="button" class="gbtn" onClick="{{goCotizacion}}" style="width: 100%; min-height: 54px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; letter-spacing: 0.1em">SOLICITAR COTIZACIÓN</button></div>
+</div>
+</sc-if>
+
+<!-- ================= CONTACTO ================= -->
+<sc-if value="{{isContacto}}" hint-placeholder-val="{{false}}">
+<div style="padding: 22px 16px 32px">
+<div style="padding: 0 6px">
+<p style="margin: 0; font-size: 10px; letter-spacing: 0.3em; color: #8A6A12; font-weight: 700">CONTACTO</p>
+<h1 style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; line-height: 1.05; font-weight: 600">Hablemos de tu evento</h1>
+</div>
+<div style="margin-top: 16px; display: flex; flex-direction: column; gap: 10px">
+<div style="padding: 16px; border-radius: 20px; background: #080808; color: #FAF8F3; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; letter-spacing: 0.2em; color: #D4AF37; font-weight: 700">809-847-4966</span>
+<div style="display: flex; gap: 8px"><a href="{{waGeneral}}" target="_blank" rel="noopener" class="gbtn" style="flex: 1; min-height: 46px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700; font-size: 14px">WhatsApp</a><a href="tel:+18098474966" class="obtn" style="flex: 1; min-height: 46px; border-radius: 999px; border: 1px solid #3A3426; color: #F5D77B; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 600; font-size: 14px">Llamar</a></div>
+</div>
+<div style="padding: 16px; border-radius: 20px; background: #080808; color: #FAF8F3; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 12px; letter-spacing: 0.2em; color: #D4AF37; font-weight: 700">849-377-0100</span>
+<div style="display: flex; gap: 8px"><a href="{{waGeneral2}}" target="_blank" rel="noopener" class="gbtn" style="flex: 1; min-height: 46px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700; font-size: 14px">WhatsApp</a><a href="tel:+18493770100" class="obtn" style="flex: 1; min-height: 46px; border-radius: 999px; border: 1px solid #3A3426; color: #F5D77B; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 600; font-size: 14px">Llamar</a></div>
+</div>
+<a href="https://www.instagram.com/jiroeventos/" target="_blank" rel="noopener" style="padding: 16px; border-radius: 20px; background: #FFFFFF; border: 1px solid #ECE4D2; display: flex; align-items: center; gap: 12px; color: #171717; text-decoration: none">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8A6A12" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/></svg>
+<span style="flex: 1"><span style="display: block; font-weight: 700">Instagram</span><span style="font-size: 13px; color: #5F5A50">@jiroeventos</span></span></a>
+<div style="padding: 16px; border-radius: 20px; background: #FFFFFF; border: 1px solid #ECE4D2; display: flex; flex-direction: column; gap: 10px; font-size: 14px">
+<div><span style="display: block; font-size: 12px; color: #5F5A50; font-weight: 600">Horario de atención</span>{{horario}}</div>
+<div><span style="display: block; font-size: 12px; color: #5F5A50; font-weight: 600">Ubicación</span>{{ubicacion}}</div>
+</div>
+</div>
+<sc-if value="{{cfNotReady}}" hint-placeholder-val="{{true}}">
+<form onSubmit="{{sendContact}}" style="margin-top: 16px; padding: 20px 18px; background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 24px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600">Escríbenos</h2>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Nombre *<input type="text" autocomplete="name" value="{{cf.nombre}}" onChange="{{onCf.nombre}}" style="min-height: 50px; border: 1px solid {{cfBd.nombre}}; border-radius: 14px; padding: 0 14px; font-size: 16px; font-weight: 400">
+<sc-if value="{{cfEB.nombre}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{cfE.nombre}}</span></sc-if></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Teléfono<input type="tel" inputmode="tel" value="{{cf.tel}}" onChange="{{onCf.tel}}" placeholder="809 000 0000" style="min-height: 50px; border: 1px solid {{cfBd.tel}}; border-radius: 14px; padding: 0 14px; font-size: 16px; font-weight: 400">
+<sc-if value="{{cfEB.tel}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{cfE.tel}}</span></sc-if></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Mensaje *<textarea rows="3" value="{{cf.msg}}" onChange="{{onCf.msg}}" style="border: 1px solid {{cfBd.msg}}; border-radius: 14px; padding: 12px 14px; font-size: 16px; font-weight: 400"></textarea>
+<sc-if value="{{cfEB.msg}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{cfE.msg}}</span></sc-if></label>
+<button type="submit" class="gbtn" style="min-height: 54px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; letter-spacing: 0.08em">CONTINUAR</button>
+</form>
+</sc-if>
+<sc-if value="{{cfReady}}" hint-placeholder-val="{{false}}">
+<div role="status" style="margin-top: 16px; padding: 20px 18px; background: #080808; color: #FAF8F3; border-radius: 24px; display: flex; flex-direction: column; gap: 10px; animation: jUp .3s ease">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 22px">Tu mensaje está listo</p>
+<a href="{{cfWa}}" target="_blank" rel="noopener" class="gbtn" style="min-height: 52px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700">Enviar por WhatsApp</a>
+</div>
+</sc-if>
+</div>
+</sc-if>
+
+</main>
+
+<a href="{{waGeneral}}" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a Eventos Jiro" style="position: absolute; right: 14px; bottom: 82px; z-index: 25; width: 56px; height: 56px; border-radius: 50%; background: #D4AF37; color: #080808; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 26px rgba(8,8,8,0.35); border: 2px solid #080808">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.3 18.7Z"/><path d="M9 10.5c.5 2 2 3.5 4 4l1.2-1.2 1.8.8-.4 1.6c-3.5 0-6.8-3.3-6.8-6.8l1.6-.4.8 1.8Z"/></svg>
+</a>
+
+<nav aria-label="Navegación principal" style="position: absolute; left: 0; right: 0; bottom: 0; height: 68px; z-index: 20; background: #080808; border-top: 1px solid #2A2418; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr))">
+<sc-for list="{{tabs}}" as="tb" hint-placeholder-count="5">
+<button type="button" onClick="{{tb.go}}" aria-current="{{tb.cur}}" style="border: 0; background: transparent; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: {{tb.color}}; font-size: 10.5px; font-weight: 600; letter-spacing: 0.02em">
+<span style="position: relative; display: flex">
+<sc-if value="{{tb.isHome}}" hint-placeholder-val="{{false}}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg></sc-if>
+<sc-if value="{{tb.isCat}}" hint-placeholder-val="{{false}}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></sc-if>
+<sc-if value="{{tb.isCot}}" hint-placeholder-val="{{false}}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></sc-if>
+<sc-if value="{{tb.isGal}}" hint-placeholder-val="{{false}}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m21 16-5-5-8 8"/></svg></sc-if>
+<sc-if value="{{tb.isCon}}" hint-placeholder-val="{{false}}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></sc-if>
+<sc-if value="{{tb.badge}}" hint-placeholder-val="{{false}}"><span style="position: absolute; top: -5px; right: -9px; min-width: 17px; height: 17px; padding: 0 4px; border-radius: 9px; background: #D4AF37; color: #080808; font-size: 10px; font-weight: 700; display: flex; align-items: center; justify-content: center">{{listN}}</span></sc-if>
+</span>
+{{tb.label}}
+</button>
+</sc-for>
+</nav>
+
+<sc-if value="{{hasToast}}" hint-placeholder-val="{{false}}">
+<div role="status" aria-live="polite" style="position: absolute; left: 14px; right: 14px; bottom: 150px; z-index: 40; background: #171717; color: #FAF8F3; border: 1px solid #3A3426; border-radius: 16px; padding: 10px 10px 10px 16px; display: flex; align-items: center; gap: 10px; box-shadow: 0 12px 32px rgba(0,0,0,0.3); animation: jUp .25s ease">
+<span style="width: 8px; height: 8px; border-radius: 50%; background: #D4AF37; flex: 0 0 8px"></span>
+<span style="flex: 1; font-size: 13.5px; line-height: 1.4">{{toastMsg}}</span>
+<sc-if value="{{toastList}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{goCotizacion}}" style="min-height: 40px; padding: 0 12px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; font-size: 12.5px">Ver lista</button></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{menu}}" hint-placeholder-val="{{false}}">
+<div style="position: absolute; inset: 0; z-index: 50">
+<button type="button" aria-label="Cerrar menú" onClick="{{closeMenu}}" style="position: absolute; inset: 0; border: 0; background: rgba(8,8,8,0.6); animation: jFade .25s ease"></button>
+<nav aria-label="Menú" style="position: absolute; top: 0; bottom: 0; right: 0; width: 320px; background: #080808; color: #FAF8F3; padding: 16px 18px 22px; display: flex; flex-direction: column; animation: jFade .3s ease; border-left: 1px solid #2A2418">
+<div style="display: flex; align-items: center; justify-content: space-between">
+<img src="img:logo-eventos-jiro" alt="Eventos Jiro" width="70" height="66" style="width: 70px; height: 66px; object-fit: contain; mix-blend-mode: lighten">
+<button type="button" aria-label="Cerrar menú" onClick="{{closeMenu}}" style="width: 44px; height: 44px; border: 1px solid #3A3426; border-radius: 50%; background: transparent; color: #FAF8F3; font-size: 22px; line-height: 1">×</button>
+</div>
+<div style="margin-top: 18px; display: flex; flex-direction: column">
+<sc-for list="{{navItems}}" as="ni" hint-placeholder-count="7">
+<button type="button" onClick="{{ni.go}}" aria-current="{{ni.cur}}" style="min-height: 54px; border: 0; border-bottom: 1px solid #1E1A12; background: transparent; text-align: left; padding: 0 4px; font-family: 'Cormorant Garamond', serif; font-size: 25px; font-weight: 600; color: {{ni.color}}; animation: jUp .4s ease both">{{ni.label}}</button>
+</sc-for>
+</div>
+<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px">
+<button type="button" class="gbtn" onClick="{{goCotizacion}}" style="min-height: 54px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; letter-spacing: 0.12em; font-size: 13px">SOLICITAR COTIZACIÓN</button>
+<div style="display: flex; gap: 8px; font-size: 13px"><a href="tel:+18098474966" style="flex: 1; min-height: 44px; border: 1px solid #3A3426; border-radius: 999px; color: #F5D77B; display: flex; align-items: center; justify-content: center; text-decoration: none">809-847-4966</a><a href="tel:+18493770100" style="flex: 1; min-height: 44px; border: 1px solid #3A3426; border-radius: 999px; color: #F5D77B; display: flex; align-items: center; justify-content: center; text-decoration: none">849-377-0100</a></div>
+<a href="https://www.instagram.com/jiroeventos/" target="_blank" rel="noopener" style="min-height: 40px; display: flex; align-items: center; justify-content: center; color: #B8B0A0; text-decoration: none; font-size: 13px">Instagram · @jiroeventos</a>
+</div>
+</nav>
+</div>
+</sc-if>
+
+<sc-if value="{{sheet}}" hint-placeholder-val="{{false}}">
+<div style="position: absolute; inset: 0; z-index: 50">
+<button type="button" aria-label="Cerrar filtros" onClick="{{closeSheet}}" style="position: absolute; inset: 0; border: 0; background: rgba(8,8,8,0.55); animation: jFade .2s ease"></button>
+<div role="dialog" aria-modal="true" aria-label="Filtros" style="position: absolute; left: 0; right: 0; bottom: 0; background: #FAF8F3; border-radius: 26px 26px 0 0; padding: 10px 20px 20px; animation: jUp .28s ease">
+<div style="display: flex; justify-content: center"><span style="width: 40px; height: 4px; border-radius: 2px; background: #D8CFB8"></span></div>
+<div style="display: flex; align-items: center; justify-content: space-between; margin-top: 8px"><h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600">Filtros</h2><button type="button" aria-label="Cerrar" onClick="{{closeSheet}}" style="width: 44px; height: 44px; border: 0; background: transparent; font-size: 22px">×</button></div>
+<p style="margin: 12px 0 8px; font-size: 13px; font-weight: 700">Categoría</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{catChips}}" as="ch" hint-placeholder-count="6"><button type="button" onClick="{{ch.pick}}" aria-pressed="{{ch.on}}" style="min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid {{ch.bd}}; background: {{ch.bg}}; color: {{ch.fg}}; font-size: 13px; font-weight: 600">{{ch.label}}</button></sc-for>
+</div>
+<label style="margin-top: 16px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700">Ordenar por
+<select value="{{sort}}" onChange="{{onSort}}" style="min-height: 48px; border: 1px solid #D8CFB8; border-radius: 14px; padding: 0 12px; font-size: 15px; font-weight: 500; background: #FFFFFF">
+<option value="rel">Fotos reales primero</option>
+<option value="asc">Precio: menor a mayor</option>
+<option value="desc">Precio: mayor a menor</option>
+<option value="name">Nombre A–Z</option>
+</select></label>
+<label style="margin-top: 12px; display: flex; align-items: center; justify-content: space-between; min-height: 48px; font-size: 14px; font-weight: 600">Solo productos con foto real<input type="checkbox" checked="{{onlyReal}}" onChange="{{onReal}}" style="width: 22px; height: 22px; accent-color: #8A6A12"></label>
+<div style="display: flex; gap: 10px; margin-top: 14px">
+<button type="button" onClick="{{clearAll}}" style="flex: 1; min-height: 52px; border: 1px solid #D8CFB8; border-radius: 999px; background: transparent; font-weight: 600">Limpiar</button>
+<button type="button" onClick="{{closeSheet}}" style="flex: 2; min-height: 52px; border: 0; border-radius: 999px; background: #080808; color: #F5D77B; font-weight: 700">Ver {{resultCount}} productos</button>
+</div>
+</div>
+</div>
+</sc-if>
+
+<sc-if value="{{hasLight}}" hint-placeholder-val="{{false}}">
+<div role="dialog" aria-modal="true" aria-label="{{lb.t}}" style="position: absolute; inset: 0; z-index: 60; background: #080808; color: #FAF8F3; display: flex; flex-direction: column; animation: jFade .25s ease">
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 12px 12px 12px 20px"><span style="font-size: 12px; letter-spacing: 0.16em; color: #D4AF37">{{lb.pos}} · {{lb.cl}}</span><button type="button" aria-label="Cerrar" onClick="{{closeLight}}" style="width: 44px; height: 44px; border: 1px solid #3A3426; border-radius: 50%; background: transparent; color: #FAF8F3; font-size: 22px">×</button></div>
+<div style="flex: 1; padding: 0 14px; display: flex; flex-direction: column; justify-content: center">
+<div style="animation: jFade .35s ease"><dc-import name="Foto" src="{{lb.img}}" ico="{{lb.ico}}" tag="{{lb.tag}}" caption="" h="460px" r="20px" s="90" hint-size="100%,460px"></dc-import></div>
+<h2 style="margin: 16px 6px 0; font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600">{{lb.t}}</h2>
+</div>
+<div style="display: flex; gap: 10px; padding: 14px 14px 22px">
+<button type="button" onClick="{{lightPrev}}" style="flex: 1; min-height: 52px; border: 1px solid #3A3426; border-radius: 999px; background: transparent; color: #FAF8F3; font-weight: 600">Anterior</button>
+<button type="button" class="gbtn" onClick="{{lightNext}}" style="flex: 1; min-height: 52px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700">Siguiente</button>
+</div>
+</div>
+</sc-if>
+
+</div>
+</x-dc></template>
+<template id="tpl-desktop"><x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+button{font:inherit;color:inherit;cursor:pointer}
+input,select,textarea{font:inherit;color:#171717}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #D4AF37;outline-offset:2px}
+a{color:#8A6A12}
+.gbtn{transition:background-color .2s ease, transform .15s ease, box-shadow .2s ease}
+.gbtn:hover{background-color:#F5D77B!important;box-shadow:0 10px 26px rgba(212,175,55,0.28)}
+.gbtn:active,.obtn:active{transform:scale(.98)}
+.obtn{transition:border-color .2s ease, color .2s ease}
+.obtn:hover{border-color:#D4AF37!important}
+.nlink{transition:color .2s ease}.nlink:hover{color:#F5D77B!important}
+.pcard{transition:transform .35s ease, box-shadow .35s ease}
+.pcard:hover{transform:translateY(-4px);box-shadow:0 22px 44px rgba(8,8,8,0.10)}
+.flink:hover{color:#F5D77B!important}
+@keyframes jUp{from{transform:translateY(26px);opacity:0}to{transform:none;opacity:1}}
+@keyframes jFade{from{opacity:0}to{opacity:1}}
+.reveal{animation:jUp .9s cubic-bezier(.2,.7,.2,1) both}
+@supports (animation-timeline: view()){.reveal{animation-timeline:view();animation-range:entry 0% entry 45%}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 100vh; min-height: 100dvh; background: #FAF8F3; font-family: Inter, system-ui, sans-serif; color: #171717; font-size: 16px; line-height: 1.55">
+
+<div style="background: #080808; color: #A39B88; font-size: 12.5px; letter-spacing: 0.04em; border-bottom: 1px solid #1E1A12">
+<div style="max-width: 1360px; margin: 0 auto; padding: 9px clamp(16px, 4vw, 48px); display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between">
+<span>Montajes en hoteles, villas, residencias y espacios privados · República Dominicana</span>
+<span style="display: flex; gap: 18px"><a href="tel:+18098474966" class="flink" style="color: #D4AF37; text-decoration: none">809-847-4966</a><a href="tel:+18493770100" class="flink" style="color: #D4AF37; text-decoration: none">849-377-0100</a><a href="https://www.instagram.com/jiroeventos/" target="_blank" rel="noopener" class="flink" style="color: #D4AF37; text-decoration: none">@jiroeventos</a></span>
+</div>
+</div>
+
+<header style="position: sticky; top: 0; z-index: 30; background: rgba(8,8,8,0.96); border-bottom: 1px solid #2A2418">
+<div style="max-width: 1360px; margin: 0 auto; padding: 10px clamp(16px, 4vw, 48px); display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px">
+<button type="button" onClick="{{goHome}}" aria-label="Eventos Jiro, ir al inicio" style="border: 0; background: transparent; padding: 0; display: flex; align-items: center; gap: 12px">
+<img src="img:logo-eventos-jiro" alt="Logotipo de Eventos Jiro" width="62" height="58" style="width: 62px; height: 58px; object-fit: contain; mix-blend-mode: lighten">
+<span style="display: flex; flex-direction: column; align-items: flex-start; line-height: 1.1"><span style="font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 21px; letter-spacing: 0.14em; color: #F5D77B">EVENTOS JIRO</span><span style="font-size: 9.5px; letter-spacing: 0.3em; color: #A39B88; font-weight: 600">EL LUJO DEL PRESTIGIO</span></span>
+</button>
+<nav aria-label="Principal" style="flex: 1 1 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 0">
+<sc-for list="{{navDesk}}" as="ni" hint-placeholder-count="7">
+<button type="button" class="nlink" onClick="{{ni.go}}" aria-current="{{ni.cur}}" style="min-height: 44px; padding: 0 9px; border: 0; background: transparent; color: {{ni.color}}; font-size: 13.5px; white-space: nowrap; font-weight: 500; letter-spacing: 0.04em; box-shadow: inset 0 -2px 0 {{ni.bar}}">{{ni.label}}</button>
+</sc-for>
+</nav>
+<button type="button" onClick="{{goCotizacion}}" aria-label="Mi lista de cotización, {{listN}} productos" class="obtn" style="height: 46px; padding: 0 14px; border: 1px solid #3A3426; border-radius: 999px; background: transparent; color: #F5D77B; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg>{{listN}}</button>
+<button type="button" class="gbtn" onClick="{{goCotizacion}}" style="height: 46px; padding: 0 22px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; font-size: 12.5px; letter-spacing: 0.14em">SOLICITAR COTIZACIÓN</button>
+</div>
+</header>
+
+<main>
+<!-- ================= INICIO ================= -->
+<sc-if value="{{isHome}}" hint-placeholder-val="{{true}}">
+<div>
+<section style="background: #080808; color: #FAF8F3; overflow: hidden">
+<div style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(16px, 4vw, 48px) 72px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 500px; min-width: 0; animation: jUp 1s ease both">
+<div style="display: flex; align-items: center; gap: 16px">
+<img src="img:logo-eventos-jiro" alt="" aria-hidden="true" width="92" height="86" style="width: 92px; height: 86px; object-fit: contain; mix-blend-mode: lighten">
+<p style="margin: 0; display: flex; align-items: center; gap: 12px; font-size: 11px; letter-spacing: 0.36em; color: #D4AF37; font-weight: 600"><span style="width: 40px; height: 1px; background: #D4AF37"></span>EL LUJO DEL PRESTIGIO</p>
+</div>
+<h1 style="margin: 26px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(44px, 5vw, 76px); line-height: 0.98; font-weight: 600; letter-spacing: 0.005em; text-transform: uppercase">Los grandes momentos merecen escenarios <span style="color: #F5D77B; font-style: italic; text-transform: none">extraordinarios</span></h1>
+<p style="margin: 24px 0 0; font-size: 18px; line-height: 1.65; color: #D9D2C3; max-width: 560px">Transformamos tus celebraciones en experiencias inolvidables. Organización, decoración y alquiler de mobiliario con el prestigio que tu evento merece.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 32px">
+<button type="button" class="gbtn" onClick="{{goCatalogo}}" style="min-height: 58px; padding: 0 34px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; font-size: 13.5px; letter-spacing: 0.16em">EXPLORAR CATÁLOGO</button>
+<button type="button" class="obtn" onClick="{{goCotizacion}}" style="min-height: 58px; padding: 0 34px; border: 1px solid #6B5A2A; border-radius: 999px; background: transparent; color: #F5D77B; font-weight: 600; font-size: 13.5px; letter-spacing: 0.16em">COTIZAR MI EVENTO</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; font-size: 11px; letter-spacing: 0.16em; color: #D4AF37; font-weight: 600">
+<span style="border: 1px solid #3A3426; border-radius: 999px; padding: 7px 14px">BODAS</span><span style="border: 1px solid #3A3426; border-radius: 999px; padding: 7px 14px">CUMPLEAÑOS</span><span style="border: 1px solid #3A3426; border-radius: 999px; padding: 7px 14px">EVENTOS EMPRESARIALES</span><span style="border: 1px solid #3A3426; border-radius: 999px; padding: 7px 14px">SALÓN PARA 110</span>
+</div>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; animation: jFade 1.4s ease both">
+<div style="grid-row: span 2"><dc-import name="Foto" src="img:mesa-verde-dorado" pos="50% 45%" z="1" tag="" caption="Mesa negra, verde y dorada" h="560px" r="28px" hint-size="100%,560px"></dc-import></div>
+<dc-import name="Foto" src="img:salon-jiro-sillas-azules" pos="50% 45%" z="1" tag="Foto real" caption="Nuestro salón" h="273px" r="28px" hint-size="100%,273px"></dc-import>
+<dc-import name="Foto" src="img:toldo-telas-lavanda" pos="50% 45%" z="1" tag="" caption="Recepción con telas" h="273px" r="28px" hint-size="100%,273px"></dc-import>
+</div>
+</div>
+</section>
+
+<section class="reveal" style="max-width: 1360px; margin: 0 auto; padding: 96px clamp(16px, 4vw, 48px) 0">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<div><p style="margin: 0; font-size: 11px; letter-spacing: 0.34em; color: #8A6A12; font-weight: 700">SERVICIOS</p><h2 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(36px, 3.6vw, 52px); line-height: 1.05; font-weight: 600; max-width: 640px">Cada celebración, a la altura del momento</h2></div>
+<button type="button" onClick="{{goServicios}}" style="min-height: 44px; border: 0; background: transparent; color: #8A6A12; font-weight: 700">Ver todos los servicios →</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 22px; margin-top: 34px">
+<sc-for list="{{services}}" as="sv" hint-placeholder-count="6">
+<article class="pcard" style="background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 26px; overflow: hidden; display: flex; flex-direction: column">
+<dc-import name="Foto" src="{{sv.img}}" pos="{{sv.pos}}" z="1" tag="" caption="" h="240px" r="0px" hint-size="100%,240px"></dc-import>
+<div style="padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 700; line-height: 1.1">{{sv.t}}</h3>
+<p style="margin: 0; font-size: 15px; color: #5F5A50; line-height: 1.6">{{sv.d}}</p>
+<div style="margin-top: auto; padding-top: 8px; display: flex; gap: 10px">
+<a href="{{sv.ask}}" target="_blank" rel="noopener" class="gbtn" style="flex: 1; min-height: 48px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700; font-size: 13.5px">Solicitar información</a>
+<button type="button" class="obtn" onClick="{{sv.cot}}" style="flex: 0 0 auto; min-height: 48px; padding: 0 20px; border: 1px solid #D8CFB8; border-radius: 999px; background: transparent; font-weight: 600; font-size: 13.5px">Cotizar</button>
+</div>
+</div>
+</article>
+</sc-for>
+</div>
+</section>
+
+<section class="reveal" style="margin-top: 96px; background: #F3EEE3; padding: 88px 0">
+<div style="max-width: 1360px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px)">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<div><p style="margin: 0; font-size: 11px; letter-spacing: 0.34em; color: #8A6A12; font-weight: 700">CATÁLOGO DE ALQUILER</p><h2 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(36px, 3.6vw, 52px); line-height: 1.05; font-weight: 600">Todo para vestir tu evento</h2><p style="margin: 10px 0 0; color: #5F5A50">{{totalProducts}} productos · precios referenciales en RD$, sujetos a cotización.</p></div>
+<button type="button" class="gbtn" onClick="{{goCatalogo}}" style="min-height: 52px; padding: 0 28px; border: 0; border-radius: 999px; background: #080808; color: #F5D77B; font-weight: 700; letter-spacing: 0.12em; font-size: 12.5px">VER CATÁLOGO COMPLETO</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin-top: 32px">
+<sc-for list="{{homeCats}}" as="c" hint-placeholder-count="5">
+<button type="button" class="pcard" onClick="{{c.pick}}" style="border: 0; padding: 0; background: transparent; text-align: left; display: flex; flex-direction: column; gap: 10px; border-radius: 22px">
+<dc-import name="Foto" src="{{c.img}}" pos="{{c.pos}}" z="{{c.z}}" tag="" caption="" h="220px" r="22px" hint-size="100%,220px"></dc-import>
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 700; line-height: 1.15">{{c.label}}</span>
+<span style="font-size: 13px; color: #5F5A50; margin-top: -8px">{{c.count}}</span>
+</button>
+</sc-for>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 18px; margin-top: 40px">
+<sc-for list="{{featured}}" as="p" hint-placeholder-count="8">
+<article class="pcard" style="background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column">
+<button type="button" onClick="{{p.open}}" aria-label="Ver {{p.n}}" style="border: 0; padding: 0; background: transparent; display: block; width: 100%"><dc-import name="Foto" src="{{p.img}}" pos="{{p.pos}}" z="{{p.z}}" ico="{{p.ico}}" tag="{{p.tag}}" caption="" h="230px" r="0px" s="70" hint-size="100%,230px"></dc-import></button>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px; flex: 1">
+<span style="font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #8A6A12; font-weight: 700">{{p.cl}}</span>
+<h3 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">{{p.n}}</h3>
+<p style="margin: 4px 0 0; font-size: 16px; font-weight: 700">{{p.price}} <span style="font-size: 12px; font-weight: 500; color: #5F5A50">{{p.u}}</span></p>
+<div style="margin-top: auto; padding-top: 12px; display: flex; gap: 8px">
+<button type="button" class="{{p.addCls}}" onClick="{{p.add}}" style="flex: 1.3; min-height: 46px; border: 0; border-radius: 999px; background: {{p.addBg}}; color: {{p.addFg}}; font-weight: 700; font-size: 12.5px">{{p.addL}}</button>
+<a href="{{p.ask}}" target="_blank" rel="noopener" class="obtn" style="flex: 1; min-height: 46px; border: 1px solid #D8CFB8; border-radius: 999px; display: flex; align-items: center; justify-content: center; color: #171717; text-decoration: none; font-weight: 600; font-size: 12.5px">Disponibilidad</a>
+</div>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section class="reveal" style="background: #080808; color: #FAF8F3; padding: 88px 0">
+<div style="max-width: 1360px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px); display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 380px">
+<p style="margin: 0; font-size: 11px; letter-spacing: 0.34em; color: #D4AF37; font-weight: 700">COTIZACIÓN EN 4 PASOS</p>
+<h2 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 3.4vw, 50px); line-height: 1.05; font-weight: 600">Arma tu lista y envíala por WhatsApp</h2>
+<p style="margin: 16px 0 26px; color: #B8B0A0; font-size: 17px; max-width: 460px">Te respondemos con disponibilidad para tu fecha y el precio final, incluyendo transporte y montaje.</p>
+<button type="button" class="gbtn" onClick="{{goCotizacion}}" style="min-height: 56px; padding: 0 30px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; letter-spacing: 0.14em; font-size: 13px">EMPEZAR MI COTIZACIÓN</button>
+</div>
+<ol style="flex: 2 1 560px; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px">
+<sc-for list="{{steps}}" as="st" hint-placeholder-count="4">
+<li style="padding: 26px; border: 1px solid #2A2418; border-radius: 22px; background: #0F0E0B">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 44px; line-height: 1; color: #D4AF37; font-weight: 600">{{st.num}}</span>
+<h3 style="margin: 14px 0 6px; font-size: 18px; font-weight: 600">{{st.t}}</h3>
+<p style="margin: 0; font-size: 15px; color: #B8B0A0; line-height: 1.55">{{st.d}}</p>
+</li>
+</sc-for>
+</ol>
+</div>
+</section>
+
+<section class="reveal" style="max-width: 1360px; margin: 0 auto; padding: 96px clamp(16px, 4vw, 48px) 0">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<div><p style="margin: 0; font-size: 11px; letter-spacing: 0.34em; color: #8A6A12; font-weight: 700">GALERÍA</p><h2 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(36px, 3.6vw, 52px); line-height: 1.05; font-weight: 600">Montajes que hablan por sí solos</h2></div>
+<button type="button" onClick="{{goGaleria}}" style="min-height: 44px; border: 0; background: transparent; color: #8A6A12; font-weight: 700">Ver la galería completa →</button>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 32px">
+<button type="button" onClick="{{g0.open}}" aria-label="Ampliar {{g0.t}}" style="grid-column: span 2; grid-row: span 2; border: 0; padding: 0; background: transparent"><dc-import name="Foto" src="{{g0.img}}" tag="" caption="{{g0.t}}" h="576px" r="26px" hint-size="100%,576px"></dc-import></button>
+<button type="button" onClick="{{g1.open}}" aria-label="Ampliar {{g1.t}}" style="grid-column: span 2; border: 0; padding: 0; background: transparent"><dc-import name="Foto" src="{{g1.img}}" tag="" caption="{{g1.t}}" h="280px" r="26px" hint-size="100%,280px"></dc-import></button>
+<button type="button" onClick="{{g2.open}}" aria-label="Ampliar {{g2.t}}" style="border: 0; padding: 0; background: transparent"><dc-import name="Foto" src="{{g2.img}}" tag="" caption="" h="280px" r="26px" hint-size="100%,280px"></dc-import></button>
+<button type="button" onClick="{{g3.open}}" aria-label="Ampliar {{g3.t}}" style="border: 0; padding: 0; background: transparent"><dc-import name="Foto" src="{{g3.img}}" tag="" caption="" h="280px" r="26px" hint-size="100%,280px"></dc-import></button>
+</div>
+</section>
+
+<section class="reveal" style="max-width: 1360px; margin: 96px auto 0; padding: 0 clamp(16px, 4vw, 48px)">
+<div style="background: #080808; color: #FAF8F3; border-radius: 36px; overflow: hidden; display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 480px; min-width: 0"><dc-import name="Foto" src="img:salon-jiro-sillas-azules" pos="50% 55%" z="1" tag="Foto real" caption="" h="560px" r="0px" hint-size="100%,560px"></dc-import></div>
+<div style="flex: 1 1 440px; padding: clamp(32px, 5vw, 64px); display: flex; flex-direction: column; justify-content: center">
+<p style="margin: 0; font-size: 11px; letter-spacing: 0.34em; color: #D4AF37; font-weight: 700">NUESTRO SALÓN DE EVENTOS</p>
+<div style="display: flex; align-items: baseline; gap: 16px; margin-top: 16px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 120px; line-height: 0.85; color: #F5D77B; font-weight: 600">110</span><span style="font-size: 17px; color: #D9D2C3; line-height: 1.3">personas<br>de capacidad</span></div>
+<h2 style="margin: 22px 0 0; font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1.1; font-weight: 600">Un espacio propio, elegante y confortable</h2>
+<p style="margin: 14px 0 0; font-size: 17px; color: #D9D2C3; line-height: 1.65">Ideal para celebraciones sociales y empresariales, con el montaje y la decoración de Eventos Jiro.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px">
+<a href="{{waSalon}}" target="_blank" rel="noopener" class="gbtn" style="min-height: 54px; padding: 0 26px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; text-decoration: none; font-weight: 700; font-size: 14px">Solicitar información</a>
+<button type="button" class="obtn" onClick="{{goSalon}}" style="min-height: 54px; padding: 0 26px; border: 1px solid #3A3426; border-radius: 999px; background: transparent; color: #F5D77B; font-weight: 600; font-size: 14px">Conocer el salón</button>
+</div>
+</div>
+</div>
+</section>
+
+<section class="reveal" style="max-width: 1360px; margin: 0 auto; padding: 96px clamp(16px, 4vw, 48px) 0; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 460px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<dc-import name="Foto" src="img:mesa-verde-dorado" tag="" caption="" h="420px" r="24px" hint-size="100%,420px"></dc-import>
+<div style="padding-top: 60px"><dc-import name="Foto" src="img:detalle-logo-jiro" tag="" caption="" h="360px" r="24px" hint-size="100%,360px"></dc-import></div>
+</div>
+<div style="flex: 1 1 460px">
+<p style="margin: 0; font-size: 11px; letter-spacing: 0.34em; color: #8A6A12; font-weight: 700">SOBRE NOSOTROS</p>
+<h2 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 3.4vw, 50px); line-height: 1.05; font-weight: 600">El lujo del prestigio, en cada detalle</h2>
+<p style="margin: 18px 0 0; font-size: 17px; color: #3A362E; line-height: 1.75">En EVENTOS JIRO creemos que cada celebración merece una presentación extraordinaria. Somos especialistas en organización, decoración, montaje y alquiler de mobiliario y equipos para eventos. Trabajamos para convertir cada ocasión en una experiencia memorable, cuidando cada detalle con elegancia, compromiso y profesionalismo.</p>
+<button type="button" onClick="{{goNosotros}}" style="margin-top: 14px; min-height: 44px; border: 0; background: transparent; padding: 0; color: #8A6A12; font-weight: 700">Conoce Eventos Jiro →</button>
+</div>
+</section>
+
+<section class="reveal" style="max-width: 1360px; margin: 96px auto 0; padding: 0 clamp(16px, 4vw, 48px)">
+<div style="border-radius: 36px; background: #171717; color: #FAF8F3; padding: clamp(36px, 5vw, 64px); display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 420px"><h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(34px, 3.4vw, 50px); line-height: 1.05; font-weight: 600">¿Tienes una fecha en mente?</h2><p style="margin: 12px 0 0; color: #D9D2C3; font-size: 17px">Escríbenos y diseñamos juntos el montaje de tu evento.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="{{waGeneral}}" target="_blank" rel="noopener" class="gbtn" style="min-height: 58px; padding: 0 28px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; text-decoration: none; font-weight: 700">WhatsApp 809-847-4966</a>
+<a href="{{waGeneral2}}" target="_blank" rel="noopener" class="obtn" style="min-height: 58px; padding: 0 28px; border-radius: 999px; border: 1px solid #3A3426; color: #F5D77B; display: flex; align-items: center; text-decoration: none; font-weight: 600">WhatsApp 849-377-0100</a>
+</div>
+</div>
+</section>
+</div>
+</sc-if>
+
+<!-- ================= SERVICIOS ================= -->
+<sc-if value="{{isServicios}}" hint-placeholder-val="{{false}}">
+<div style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(16px, 4vw, 48px) 0">
+<p style="margin: 0; font-size: 11px; letter-spacing: 0.34em; color: #8A6A12; font-weight: 700">SERVICIOS</p>
+<h1 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(40px, 4.4vw, 64px); line-height: 1.02; font-weight: 600; max-width: 820px">Organización, decoración y montaje para cada ocasión</h1>
+<p style="margin: 16px 0 0; font-size: 18px; color: #5F5A50; max-width: 680px">Montamos en hoteles, villas, residencias, espacios privados y en nuestro propio salón con capacidad para 110 personas.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 24px; margin-top: 40px">
+<sc-for list="{{services}}" as="sv" hint-placeholder-count="6">
+<article class="pcard reveal" style="background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 28px; overflow: hidden; display: flex; flex-direction: column">
+<dc-import name="Foto" src="{{sv.img}}" pos="{{sv.pos}}" z="1" tag="" caption="" h="300px" r="0px" hint-size="100%,300px"></dc-import>
+<div style="padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 700; line-height: 1.05">{{sv.t}}</h2>
+<p style="margin: 0; font-size: 16px; color: #5F5A50; line-height: 1.6">{{sv.d}}</p>
+<div style="margin-top: auto; padding-top: 10px; display: flex; gap: 10px">
+<a href="{{sv.ask}}" target="_blank" rel="noopener" class="gbtn" style="flex: 1; min-height: 50px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700; font-size: 14px">Solicitar información</a>
+<button type="button" class="obtn" onClick="{{sv.cot}}" style="flex: 1; min-height: 50px; border: 1px solid #D8CFB8; border-radius: 999px; background: transparent; font-weight: 600; font-size: 14px">Agregar a mi cotización</button>
+</div>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</sc-if>
+
+<!-- ================= CATÁLOGO ================= -->
+<sc-if value="{{isCatalogo}}" hint-placeholder-val="{{false}}">
+<div style="max-width: 1360px; margin: 0 auto; padding: 48px clamp(16px, 4vw, 48px) 0">
+<p style="margin: 0; font-size: 11px; letter-spacing: 0.34em; color: #8A6A12; font-weight: 700">CATÁLOGO DE ALQUILER</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-end; justify-content: space-between">
+<h1 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.02; font-weight: 600">Mobiliario y equipos para eventos</h1>
+<form role="search" onSubmit="{{doSearch}}" style="display: flex; align-items: center; gap: 8px; background: #FFFFFF; border: 1px solid #E3DAC6; border-radius: 999px; padding: 0 8px 0 18px; height: 54px; width: 420px; max-width: 100%">
+<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#5F5A50" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input type="search" aria-label="Buscar productos" placeholder="Buscar sillas, copas, chafing dish…" value="{{q}}" onChange="{{onQ}}" style="flex: 1; min-width: 0; border: 0; background: transparent; font-size: 16px; height: 46px">
+<sc-if value="{{hasQ}}" hint-placeholder-val="{{false}}"><button type="button" aria-label="Borrar búsqueda" onClick="{{clearQ}}" style="width: 40px; height: 40px; border: 0; background: transparent; font-size: 20px; color: #5F5A50">×</button></sc-if>
+</form>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; margin-top: 30px; align-items: flex-start">
+<aside aria-label="Filtros" style="flex: 1 1 260px; max-width: 100%; position: sticky; top: 104px; background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 22px">
+<div>
+<p style="margin: 0 0 10px; font-size: 11px; letter-spacing: 0.24em; font-weight: 700; color: #8A6A12">CATEGORÍAS</p>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<sc-for list="{{catChipsD}}" as="cr" hint-placeholder-count="6">
+<button type="button" onClick="{{cr.pick}}" aria-pressed="{{cr.on}}" style="min-height: 44px; border: 0; border-radius: 12px; background: {{cr.bg}}; color: {{cr.fg}}; padding: 0 14px; display: flex; align-items: center; justify-content: space-between; font-size: 14.5px; font-weight: 600; text-align: left">{{cr.label}}<span style="font-weight: 500; opacity: 0.7">{{cr.count}}</span></button>
+</sc-for>
+</div>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 11px; letter-spacing: 0.24em; font-weight: 700; color: #8A6A12">ORDENAR POR
+<select value="{{sort}}" onChange="{{onSort}}" style="min-height: 46px; border: 1px solid #D8CFB8; border-radius: 12px; padding: 0 12px; font-size: 14.5px; font-weight: 500; letter-spacing: 0; color: #171717; background: #FFFFFF">
+<option value="rel">Fotos reales primero</option>
+<option value="asc">Precio: menor a mayor</option>
+<option value="desc">Precio: mayor a menor</option>
+<option value="name">Nombre A–Z</option>
+</select></label>
+<label style="display: flex; align-items: center; gap: 10px; min-height: 40px; font-size: 14.5px; font-weight: 600"><input type="checkbox" checked="{{onlyReal}}" onChange="{{onReal}}" style="width: 20px; height: 20px; accent-color: #8A6A12">Solo productos con foto real</label>
+<button type="button" onClick="{{clearAll}}" class="obtn" style="min-height: 46px; border: 1px solid #D8CFB8; border-radius: 999px; background: transparent; font-weight: 600; font-size: 14px">Limpiar filtros</button>
+<p style="margin: 0; font-size: 12.5px; color: #5F5A50; line-height: 1.55">«Imagen ilustrativa» identifica productos de demostración. Precios referenciales, sujetos a cotización.</p>
+</aside>
+<div style="flex: 999 1 640px; min-width: 0">
+<p style="margin: 0 0 16px; font-size: 15px; font-weight: 600">{{resultText}}</p>
+<sc-if value="{{hasResults}}" hint-placeholder-val="{{true}}">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px">
+<sc-for list="{{results}}" as="p" hint-placeholder-count="9">
+<article class="pcard" style="background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 22px; overflow: hidden; display: flex; flex-direction: column; animation: jFade .3s ease">
+<button type="button" onClick="{{p.open}}" aria-label="Ver detalles de {{p.n}}" style="border: 0; padding: 0; background: transparent; display: block; width: 100%"><dc-import name="Foto" src="{{p.img}}" pos="{{p.pos}}" z="{{p.z}}" ico="{{p.ico}}" tag="{{p.tag}}" caption="" h="220px" r="0px" s="66" hint-size="100%,220px"></dc-import></button>
+<div style="padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 4px; flex: 1">
+<span style="font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #8A6A12; font-weight: 700">{{p.cl}}</span>
+<h3 style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.3">{{p.n}}</h3>
+<p style="margin: 2px 0 0; font-size: 14px; color: #5F5A50; line-height: 1.5">{{p.d}}</p>
+<p style="margin: 8px 0 0; font-size: 16px; font-weight: 700">{{p.price}} <span style="font-size: 12px; font-weight: 500; color: #5F5A50">{{p.u}} · referencial</span></p>
+<sc-if value="{{p.hasStock}}" hint-placeholder-val="{{false}}"><span style="align-self: flex-start; margin-top: 4px; font-size: 11.5px; font-weight: 600; color: #080808; background: #F5D77B; padding: 3px 10px; border-radius: 999px">{{p.stock}}</span></sc-if>
+<div style="margin-top: auto; padding-top: 14px; display: flex; flex-direction: column; gap: 8px">
+<button type="button" class="{{p.addCls}}" onClick="{{p.add}}" style="min-height: 46px; border: 0; border-radius: 999px; background: {{p.addBg}}; color: {{p.addFg}}; font-weight: 700; font-size: 13px">{{p.addL}}</button>
+<a href="{{p.ask}}" target="_blank" rel="noopener" class="obtn" style="min-height: 44px; border: 1px solid #D8CFB8; border-radius: 999px; display: flex; align-items: center; justify-content: center; color: #171717; text-decoration: none; font-weight: 600; font-size: 13px">Consultar disponibilidad</a>
+</div>
+</div>
+</article>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{noResults}}" hint-placeholder-val="{{false}}">
+<div style="padding: 60px 24px; border: 1px dashed #D8CFB8; border-radius: 28px; text-align: center">
+<h2 style="margin: 0 0 8px; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600">No encontramos productos</h2>
+<p style="margin: 0 0 20px; color: #5F5A50">Prueba con otra palabra o pregúntanos por WhatsApp: también conseguimos piezas especiales.</p>
+<button type="button" onClick="{{clearAll}}" style="min-height: 50px; padding: 0 26px; border: 0; border-radius: 999px; background: #080808; color: #F5D77B; font-weight: 700">Limpiar filtros</button>
+</div>
+</sc-if>
+</div>
+</div>
+</div>
+</sc-if>
+
+<!-- ================= DETALLE ================= -->
+<sc-if value="{{isDetalle}}" hint-placeholder-val="{{false}}">
+<div style="max-width: 1360px; margin: 0 auto; padding: 28px clamp(16px, 4vw, 48px) 0">
+<nav aria-label="Ruta" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 14px; color: #5F5A50">
+<button type="button" onClick="{{goHome}}" style="border: 0; background: transparent; padding: 0; min-height: 36px; color: #5F5A50">Inicio</button><span aria-hidden="true">/</span>
+<button type="button" onClick="{{goCatalogo}}" style="border: 0; background: transparent; padding: 0; min-height: 36px; color: #5F5A50">Catálogo</button><span aria-hidden="true">/</span>
+<span style="color: #171717; font-weight: 600">{{dt.n}}</span>
+</nav>
+<div style="display: flex; flex-wrap: wrap; gap: 48px; margin-top: 18px; align-items: flex-start">
+<div style="flex: 1 1 540px; min-width: 0">
+<dc-import name="Foto" src="{{dt.main.src}}" pos="{{dt.main.pos}}" z="{{dt.main.z}}" ico="{{dt.main.ico}}" tag="{{dt.main.tag}}" caption="" h="580px" r="30px" s="150" hint-size="100%,580px"></dc-import>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px">
+<sc-for list="{{dt.thumbs}}" as="th" hint-placeholder-count="2">
+<button type="button" onClick="{{th.pick}}" aria-label="Ver {{th.cap}}" aria-pressed="{{th.on}}" style="padding: 0; border: 2px solid {{th.bd}}; border-radius: 20px; overflow: hidden; background: transparent"><dc-import name="Foto" src="{{th.src}}" pos="{{th.pos}}" z="{{th.z}}" ico="{{th.ico}}" tag="" caption="{{th.cap}}" h="130px" r="0px" s="44" hint-size="100%,130px"></dc-import></button>
+</sc-for>
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 11px; letter-spacing: 0.34em; text-transform: uppercase; color: #8A6A12; font-weight: 700">{{dt.cl}}</p>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(40px, 4vw, 58px); line-height: 1.02; font-weight: 600">{{dt.n}}</h1>
+<p style="margin: 0; font-size: 28px; font-weight: 700">{{dt.price}} <span style="font-size: 15px; font-weight: 500; color: #5F5A50">{{dt.u}}</span></p>
+<p style="margin: -8px 0 0; font-size: 13px; color: #5F5A50">Precio referencial por evento, sujeto a cotización.</p>
+<sc-if value="{{dt.hasStock}}" hint-placeholder-val="{{false}}"><p style="margin: 0; align-self: flex-start; font-size: 13px; font-weight: 600; color: #080808; background: #F5D77B; padding: 5px 14px; border-radius: 999px">{{dt.stock}}</p></sc-if>
+<p style="margin: 0; font-size: 17px; color: #3A362E; line-height: 1.7">{{dt.d}}</p>
+<p style="margin: 0; font-size: 13.5px; color: #5F5A50; line-height: 1.5; padding: 12px 14px; background: #F3EEE3; border-radius: 14px">{{dt.tagNote}}</p>
+<div style="padding: 22px; background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 26px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px">
+<span style="font-weight: 600">Cantidad<span style="display: block; font-size: 13px; font-weight: 400; color: #5F5A50">mínimo sugerido {{dt.min}}</span></span>
+<div style="display: flex; align-items: center; border: 1px solid #D8CFB8; border-radius: 999px">
+<button type="button" aria-label="Restar uno" onClick="{{qtyDec}}" style="width: 48px; height: 48px; border: 0; background: transparent; font-size: 20px">−</button>
+<input type="number" min="1" aria-label="Cantidad" value="{{qty}}" onChange="{{onQty}}" style="width: 70px; height: 48px; border: 0; background: transparent; text-align: center; font-size: 18px; font-weight: 700">
+<button type="button" aria-label="Sumar uno" onClick="{{qtyInc}}" style="width: 48px; height: 48px; border: 0; background: transparent; font-size: 20px">+</button>
+</div>
+</div>
+<p style="margin: 0; color: #5F5A50; font-size: 14px">{{dt.ref}}</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<button type="button" class="gbtn" onClick="{{addDetail}}" style="flex: 1 1 200px; min-height: 56px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; letter-spacing: 0.1em; font-size: 13.5px">AGREGAR A COTIZACIÓN</button>
+<a href="{{dt.ask}}" target="_blank" rel="noopener" class="obtn" style="flex: 1 1 200px; min-height: 56px; border: 1px solid #D8CFB8; border-radius: 999px; display: flex; align-items: center; justify-content: center; color: #171717; text-decoration: none; font-weight: 600">Consultar disponibilidad</a>
+</div>
+</div>
+<ul style="margin: 4px 0 0; padding: 0 0 0 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; color: #3A362E">
+<li>La disponibilidad depende de la fecha y se confirma por WhatsApp.</li>
+<li>Transporte, montaje y desmontaje se cotizan según la ubicación.</li>
+</ul>
+</div>
+</div>
+<h2 style="margin: 64px 0 18px; font-family: 'Cormorant Garamond', serif; font-size: 38px; font-weight: 600">Combínalo con</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px">
+<sc-for list="{{related}}" as="p" hint-placeholder-count="5">
+<button type="button" class="pcard" onClick="{{p.open}}" style="border: 1px solid #ECE4D2; border-radius: 20px; overflow: hidden; background: #FFFFFF; padding: 0; text-align: left; display: flex; flex-direction: column">
+<dc-import name="Foto" src="{{p.img}}" pos="{{p.pos}}" z="{{p.z}}" ico="{{p.ico}}" tag="" caption="" h="160px" r="0px" s="52" hint-size="100%,160px"></dc-import>
+<span style="padding: 12px 14px 2px; font-size: 15px; font-weight: 600; line-height: 1.3">{{p.n}}</span>
+<span style="padding: 0 14px 14px; font-size: 14px; font-weight: 700; color: #8A6A12">{{p.price}}</span>
+</button>
+</sc-for>
+</div>
+</div>
+</sc-if>
+
+<!-- ================= COTIZACIÓN ================= -->
+<sc-if value="{{isCotizacion}}" hint-placeholder-val="{{false}}">
+<div style="max-width: 1360px; margin: 0 auto; padding: 48px clamp(16px, 4vw, 48px) 0">
+<p style="margin: 0; font-size: 11px; letter-spacing: 0.34em; color: #8A6A12; font-weight: 700">SOLICITUD DE COTIZACIÓN</p>
+<h1 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(40px, 4.2vw, 60px); line-height: 1.02; font-weight: 600">Tu lista de cotización</h1>
+<p style="margin: 10px 0 0; font-size: 17px; color: #5F5A50">Revisa tus productos, cuéntanos de tu evento y envíalo por WhatsApp. Nada queda reservado hasta que te confirmemos.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; margin-top: 30px; align-items: flex-start">
+<div style="flex: 999 1 560px; min-width: 0">
+<sc-if value="{{listEmpty}}" hint-placeholder-val="{{true}}">
+<div style="padding: 56px 24px; border: 1px dashed #D8CFB8; border-radius: 28px; text-align: center">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600">Aún no agregaste productos</p>
+<p style="margin: 8px auto 18px; color: #5F5A50; max-width: 460px">Arma tu lista desde el catálogo o describe lo que necesitas en comentarios.</p>
+<button type="button" onClick="{{goCatalogo}}" style="min-height: 52px; padding: 0 26px; border: 0; border-radius: 999px; background: #080808; color: #F5D77B; font-weight: 700">Explorar catálogo</button>
+</div>
+</sc-if>
+<sc-if value="{{hasList}}" hint-placeholder-val="{{false}}">
+<div style="background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 26px; padding: 6px 22px">
+<ul style="list-style: none; margin: 0; padding: 0">
+<sc-for list="{{lines}}" as="l" hint-placeholder-count="3">
+<li style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 20px; padding: 16px 0; border-bottom: 1px solid #F0EADC">
+<button type="button" onClick="{{l.open}}" aria-label="Ver {{l.n}}" style="flex: 0 0 88px; padding: 0; border: 0; background: transparent"><dc-import name="Foto" src="{{l.img}}" pos="{{l.pos}}" z="{{l.z}}" ico="{{l.ico}}" tag="" caption="" h="88px" r="16px" s="32" hint-size="88px,88px"></dc-import></button>
+<div style="flex: 1 1 200px; min-width: 0"><h3 style="margin: 0; font-size: 16px; font-weight: 600">{{l.n}}</h3><p style="margin: 4px 0 0; font-size: 13.5px; color: #5F5A50">{{l.unit}}</p></div>
+<div style="display: flex; align-items: center; border: 1px solid #D8CFB8; border-radius: 999px">
+<button type="button" aria-label="Restar uno" onClick="{{l.dec}}" style="width: 42px; height: 44px; border: 0; background: transparent; font-size: 18px">−</button>
+<input type="number" min="1" aria-label="Cantidad de {{l.n}}" value="{{l.qty}}" onChange="{{l.onQty}}" style="width: 60px; height: 44px; border: 0; background: transparent; text-align: center; font-weight: 700; font-size: 15px">
+<button type="button" aria-label="Sumar uno" onClick="{{l.inc}}" style="width: 42px; height: 44px; border: 0; background: transparent; font-size: 18px">+</button>
+</div>
+<span style="width: 140px; text-align: right; font-weight: 700">{{l.total}}</span>
+<button type="button" onClick="{{l.remove}}" aria-label="Quitar {{l.n}}" style="width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: #5F5A50; font-size: 22px">×</button>
+</li>
+</sc-for>
+</ul>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 0">
+<div style="display: flex; gap: 18px"><button type="button" onClick="{{goCatalogo}}" style="min-height: 44px; border: 0; background: transparent; padding: 0; color: #8A6A12; font-weight: 600">+ Agregar más productos</button><button type="button" onClick="{{emptyList}}" style="min-height: 44px; border: 0; background: transparent; padding: 0; color: #B3261E; font-weight: 600">Vaciar lista</button></div>
+<span style="font-size: 14px; color: #5F5A50">{{pieces}} piezas · referencia <strong style="color: #171717">{{refTotal}}</strong> <span style="font-size: 12.5px">(sin transporte ni montaje)</span></span>
+</div>
+</div>
+</sc-if>
+</div>
+<aside style="flex: 1 1 420px; max-width: 100%; position: sticky; top: 104px">
+<sc-if value="{{notReady}}" hint-placeholder-val="{{true}}">
+<form onSubmit="{{prepare}}" style="padding: 26px; background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 28px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600">Detalles del evento</h2>
+<sc-if value="{{erB.items}}" hint-placeholder-val="{{false}}"><p role="alert" style="margin: 0; padding: 10px 12px; border-radius: 12px; background: #FBE9E7; color: #B3261E; font-size: 13.5px">{{er.items}}</p></sc-if>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Tipo de celebración *
+<select value="{{f.tipo}}" onChange="{{on.tipo}}" style="min-height: 50px; border: 1px solid {{bd.tipo}}; border-radius: 14px; padding: 0 12px; font-size: 16px; font-weight: 400; background: #FFFFFF">
+<option value="">Selecciona una opción</option>
+<option value="Boda">Boda</option>
+<option value="Cumpleaños">Cumpleaños</option>
+<option value="Quinceañero">Quinceañero</option>
+<option value="Baby shower">Baby shower</option>
+<option value="Graduación">Graduación</option>
+<option value="Evento corporativo">Evento corporativo</option>
+<option value="Cena privada">Cena privada</option>
+<option value="Decoración">Decoración</option>
+<option value="Alquiler de mobiliario">Alquiler de mobiliario</option>
+<option value="Buffet">Buffet</option>
+<option value="Otro">Otro</option>
+</select>
+<sc-if value="{{erB.tipo}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{er.tipo}}</span></sc-if></label>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Fecha *<input type="date" value="{{f.fecha}}" onChange="{{on.fecha}}" style="min-height: 50px; border: 1px solid {{bd.fecha}}; border-radius: 14px; padding: 0 10px; font-size: 15px; font-weight: 400"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Invitados<input type="number" min="1" value="{{f.inv}}" onChange="{{on.inv}}" placeholder="100" style="min-height: 50px; border: 1px solid #D8CFB8; border-radius: 14px; padding: 0 12px; font-size: 16px; font-weight: 400"></label>
+</div>
+<sc-if value="{{erB.fecha}}" hint-placeholder-val="{{false}}"><span role="alert" style="margin-top: -8px; font-size: 13px; color: #B3261E; font-weight: 500">{{er.fecha}}</span></sc-if>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Provincia
+<select value="{{f.prov}}" onChange="{{on.prov}}" style="min-height: 50px; border: 1px solid #D8CFB8; border-radius: 14px; padding: 0 12px; font-size: 16px; font-weight: 400; background: #FFFFFF">
+<option value="Santo Domingo">Santo Domingo</option>
+<option value="Distrito Nacional">Distrito Nacional</option>
+<option value="Santiago">Santiago</option>
+<option value="La Altagracia (Punta Cana)">La Altagracia (Punta Cana)</option>
+<option value="La Romana">La Romana</option>
+<option value="San Pedro de Macorís">San Pedro de Macorís</option>
+<option value="San Cristóbal">San Cristóbal</option>
+<option value="La Vega">La Vega</option>
+<option value="Puerto Plata">Puerto Plata</option>
+<option value="Otra provincia">Otra provincia</option>
+</select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Lugar del evento *<input type="text" value="{{f.ubic}}" onChange="{{on.ubic}}" placeholder="Hotel, villa, residencia o sector" style="min-height: 50px; border: 1px solid {{bd.ubic}}; border-radius: 14px; padding: 0 14px; font-size: 16px; font-weight: 400">
+<sc-if value="{{erB.ubic}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{er.ubic}}</span></sc-if></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Tu nombre *<input type="text" autocomplete="name" value="{{f.nombre}}" onChange="{{on.nombre}}" placeholder="Nombre y apellido" style="min-height: 50px; border: 1px solid {{bd.nombre}}; border-radius: 14px; padding: 0 14px; font-size: 16px; font-weight: 400">
+<sc-if value="{{erB.nombre}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{er.nombre}}</span></sc-if></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Comentarios<textarea rows="3" value="{{f.notas}}" onChange="{{on.notas}}" placeholder="Colores, temática, horario de montaje…" style="border: 1px solid #D8CFB8; border-radius: 14px; padding: 12px 14px; font-size: 16px; font-weight: 400; resize: vertical"></textarea></label>
+<button type="submit" class="gbtn" style="min-height: 56px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; letter-spacing: 0.1em; font-size: 13px">PREPARAR MENSAJE DE WHATSAPP</button>
+</form>
+</sc-if>
+<sc-if value="{{ready}}" hint-placeholder-val="{{false}}">
+<div style="padding: 26px; background: #080808; color: #FAF8F3; border-radius: 28px; animation: jUp .35s ease">
+<p style="margin: 0; font-size: 11px; letter-spacing: 0.3em; color: #D4AF37; font-weight: 700">LISTO PARA ENVIAR</p>
+<h2 style="margin: 8px 0 14px; font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600">Revisa tu mensaje</h2>
+<p style="margin: 0; padding: 16px; border-radius: 16px; background: #171717; color: #D9D2C3; font-size: 14px; line-height: 1.6; white-space: pre-line">{{quotePreview}}</p>
+<a href="{{waQuote}}" target="_blank" rel="noopener" class="gbtn" style="margin-top: 16px; min-height: 56px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700">Enviar por WhatsApp al 809-847-4966</a>
+<a href="{{waQuote2}}" target="_blank" rel="noopener" class="obtn" style="margin-top: 10px; min-height: 50px; border-radius: 999px; border: 1px solid #3A3426; color: #F5D77B; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 600">Enviar al 849-377-0100</a>
+<button type="button" onClick="{{editQuote}}" style="margin-top: 8px; width: 100%; min-height: 44px; border: 0; background: transparent; color: #B8B0A0; font-weight: 600">Editar detalles</button>
+</div>
+</sc-if>
+</aside>
+</div>
+</div>
+</sc-if>
+
+<!-- ================= GALERÍA ================= -->
+<sc-if value="{{isGaleria}}" hint-placeholder-val="{{false}}">
+<div style="background: #080808; color: #FAF8F3; padding: 56px 0 88px; margin-bottom: -88px">
+<div style="max-width: 1360px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 48px)">
+<p style="margin: 0; font-size: 11px; letter-spacing: 0.34em; color: #D4AF37; font-weight: 700">GALERÍA</p>
+<h1 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(40px, 4.4vw, 64px); line-height: 1.02; font-weight: 600">Montajes que hablan por sí solos</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px">
+<sc-for list="{{gChipsD}}" as="ch" hint-placeholder-count="8"><button type="button" onClick="{{ch.pick}}" aria-pressed="{{ch.on}}" style="min-height: 42px; padding: 0 18px; border-radius: 999px; border: 1px solid {{ch.bd}}; background: {{ch.bg}}; color: {{ch.fg}}; font-size: 14px; font-weight: 600">{{ch.label}}</button></sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; margin-top: 30px; align-items: flex-start">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<sc-for list="{{g3a}}" as="g" hint-placeholder-count="2"><button type="button" onClick="{{g.open}}" aria-label="Ampliar {{g.t}}" style="border: 0; padding: 0; background: transparent; text-align: left; display: flex; flex-direction: column; gap: 10px; color: #FAF8F3; animation: jFade .4s ease"><dc-import name="Foto" src="{{g.img}}" ico="{{g.ico}}" tag="{{g.tag}}" caption="" h="{{g.hd}}" r="24px" s="80" hint-size="100%,300px"></dc-import><span style="font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 600">{{g.t}}</span><span style="font-size: 12px; letter-spacing: 0.16em; color: #D4AF37; margin-top: -8px">{{g.cl}}</span></button></sc-for>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<sc-for list="{{g3b}}" as="g" hint-placeholder-count="2"><button type="button" onClick="{{g.open}}" aria-label="Ampliar {{g.t}}" style="border: 0; padding: 0; background: transparent; text-align: left; display: flex; flex-direction: column; gap: 10px; color: #FAF8F3; animation: jFade .4s ease"><dc-import name="Foto" src="{{g.img}}" ico="{{g.ico}}" tag="{{g.tag}}" caption="" h="{{g.hd}}" r="24px" s="80" hint-size="100%,300px"></dc-import><span style="font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 600">{{g.t}}</span><span style="font-size: 12px; letter-spacing: 0.16em; color: #D4AF37; margin-top: -8px">{{g.cl}}</span></button></sc-for>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<sc-for list="{{g3c}}" as="g" hint-placeholder-count="2"><button type="button" onClick="{{g.open}}" aria-label="Ampliar {{g.t}}" style="border: 0; padding: 0; background: transparent; text-align: left; display: flex; flex-direction: column; gap: 10px; color: #FAF8F3; animation: jFade .4s ease"><dc-import name="Foto" src="{{g.img}}" ico="{{g.ico}}" tag="{{g.tag}}" caption="" h="{{g.hd}}" r="24px" s="80" hint-size="100%,300px"></dc-import><span style="font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 600">{{g.t}}</span><span style="font-size: 12px; letter-spacing: 0.16em; color: #D4AF37; margin-top: -8px">{{g.cl}}</span></button></sc-for>
+</div>
+</div>
+<sc-if value="{{noGallery}}" hint-placeholder-val="{{false}}"><p style="margin: 24px 0 0; color: #B8B0A0">Pronto agregaremos fotos de esta categoría.</p></sc-if>
+<a href="https://www.instagram.com/jiroeventos/" target="_blank" rel="noopener" class="obtn" style="margin-top: 32px; display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border: 1px solid #3A3426; border-radius: 999px; color: #F5D77B; text-decoration: none; font-weight: 600">Más montajes en Instagram @jiroeventos</a>
+</div>
+</div>
+</sc-if>
+
+<!-- ================= SALÓN ================= -->
+<sc-if value="{{isSalon}}" hint-placeholder-val="{{false}}">
+<div>
+<section style="background: #080808; color: #FAF8F3">
+<div style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(16px, 4vw, 48px) 72px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 460px">
+<p style="margin: 0; font-size: 11px; letter-spacing: 0.34em; color: #D4AF37; font-weight: 700">NUESTRO SALÓN DE EVENTOS</p>
+<h1 style="margin: 12px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(42px, 4.6vw, 68px); line-height: 1.0; font-weight: 600">Un espacio propio para tus celebraciones</h1>
+<p style="margin: 20px 0 0; font-size: 18px; color: #D9D2C3; line-height: 1.65; max-width: 520px">Un ambiente elegante y confortable, ideal para celebraciones sociales y empresariales, con el montaje y la decoración de Eventos Jiro.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px">
+<div style="padding: 20px 24px; border: 1px solid #2A2418; border-radius: 22px"><span style="display: block; font-family: 'Cormorant Garamond', serif; font-size: 56px; line-height: 1; color: #F5D77B; font-weight: 600">110</span><span style="font-size: 14px; color: #B8B0A0">personas de capacidad</span></div>
+<div style="padding: 20px 24px; border: 1px solid #2A2418; border-radius: 22px; max-width: 260px"><span style="display: block; font-family: 'Cormorant Garamond', serif; font-size: 28px; line-height: 1.1; font-weight: 600">Social y empresarial</span><span style="font-size: 14px; color: #B8B0A0">bodas, cumpleaños, reuniones y celebraciones</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px">
+<a href="{{waSalon}}" target="_blank" rel="noopener" class="gbtn" style="min-height: 56px; padding: 0 28px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; text-decoration: none; font-weight: 700">Solicitar información del salón</a>
+<button type="button" class="obtn" onClick="{{addSalon}}" style="min-height: 56px; padding: 0 28px; border: 1px solid #3A3426; border-radius: 999px; background: transparent; color: #F5D77B; font-weight: 600">Incluir en mi cotización</button>
+</div>
+<p style="margin: 16px 0 0; font-size: 13.5px; color: #8C8576">Dirección, tarifas y fechas disponibles se comparten al solicitar información.</p>
+</div>
+<div style="flex: 1 1 480px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px"><div style="grid-row: span 2"><dc-import name="Foto" src="img:salon-jiro-sillas-azules" pos="50% 55%" z="1" tag="Foto real" caption="Salón Eventos Jiro" h="640px" r="32px" hint-size="100%,640px"></dc-import></div><dc-import name="Foto" src="img:salon-jiro" pos="50% 50%" z="1" tag="" caption="Ceremonia" h="313px" r="32px" hint-size="100%,313px"></dc-import><dc-import name="Foto" src="img:detalle-logo-jiro" pos="50% 50%" z="1" tag="" caption="Detalles Jiro" h="313px" r="32px" hint-size="100%,313px"></dc-import></div>
+</div>
+</section>
+</div>
+</sc-if>
+
+<!-- ================= NOSOTROS ================= -->
+<sc-if value="{{isNosotros}}" hint-placeholder-val="{{false}}">
+<div style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(16px, 4vw, 48px) 0">
+<div style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 1 1 480px">
+<p style="margin: 0; font-size: 11px; letter-spacing: 0.34em; color: #8A6A12; font-weight: 700">SOBRE NOSOTROS</p>
+<h1 style="margin: 12px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(42px, 4.6vw, 66px); line-height: 1.0; font-weight: 600">El lujo del prestigio, en cada detalle</h1>
+<p style="margin: 22px 0 0; font-size: 18px; color: #3A362E; line-height: 1.8">En EVENTOS JIRO creemos que cada celebración merece una presentación extraordinaria. Somos especialistas en organización, decoración, montaje y alquiler de mobiliario y equipos para eventos. Trabajamos para convertir cada ocasión en una experiencia memorable, cuidando cada detalle con elegancia, compromiso y profesionalismo.</p>
+<button type="button" class="gbtn" onClick="{{goCotizacion}}" style="margin-top: 26px; min-height: 56px; padding: 0 30px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; letter-spacing: 0.14em; font-size: 13px">SOLICITAR COTIZACIÓN</button>
+</div>
+<div style="flex: 1 1 480px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<div style="grid-column: span 2"><dc-import name="Foto" src="img:detalle-logo-jiro" pos="50% 55%" tag="" caption="" h="320px" r="26px" hint-size="100%,320px"></dc-import></div>
+<dc-import name="Foto" src="img:decoracion-boho" tag="" caption="" h="260px" r="26px" hint-size="100%,260px"></dc-import>
+<dc-import name="Foto" src="img:mesa-verde-dorado" tag="" caption="" h="260px" r="26px" hint-size="100%,260px"></dc-import>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; margin-top: 64px">
+<div style="padding: 30px; border-radius: 26px; background: #080808; color: #FAF8F3"><h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; color: #F5D77B; font-weight: 600">Elegancia</h2><p style="margin: 8px 0 0; color: #D9D2C3">Montajes cuidados, con piezas escogidas para cada estilo.</p></div>
+<div style="padding: 30px; border-radius: 26px; background: #FFFFFF; border: 1px solid #ECE4D2"><h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 600">Compromiso</h2><p style="margin: 8px 0 0; color: #5F5A50">Cada evento se trata como si fuera el más importante.</p></div>
+<div style="padding: 30px; border-radius: 26px; background: #FFFFFF; border: 1px solid #ECE4D2"><h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 34px; font-weight: 600">Profesionalismo</h2><p style="margin: 8px 0 0; color: #5F5A50">Organización, montaje y servicio con atención al detalle.</p></div>
+</div>
+</div>
+</sc-if>
+
+<!-- ================= CONTACTO ================= -->
+<sc-if value="{{isContacto}}" hint-placeholder-val="{{false}}">
+<div style="max-width: 1360px; margin: 0 auto; padding: 56px clamp(16px, 4vw, 48px) 0">
+<p style="margin: 0; font-size: 11px; letter-spacing: 0.34em; color: #8A6A12; font-weight: 700">CONTACTO</p>
+<h1 style="margin: 10px 0 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(42px, 4.6vw, 66px); line-height: 1.0; font-weight: 600">Hablemos de tu evento</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; margin-top: 34px; align-items: flex-start">
+<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px">
+<div style="padding: 22px; border-radius: 24px; background: #080808; color: #FAF8F3; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; color: #F5D77B; font-weight: 600">809-847-4966</span><div style="display: flex; gap: 8px"><a href="{{waGeneral}}" target="_blank" rel="noopener" class="gbtn" style="flex: 1; min-height: 46px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700; font-size: 14px">WhatsApp</a><a href="tel:+18098474966" class="obtn" style="flex: 1; min-height: 46px; border-radius: 999px; border: 1px solid #3A3426; color: #F5D77B; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 600; font-size: 14px">Llamar</a></div></div>
+<div style="padding: 22px; border-radius: 24px; background: #080808; color: #FAF8F3; display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; color: #F5D77B; font-weight: 600">849-377-0100</span><div style="display: flex; gap: 8px"><a href="{{waGeneral2}}" target="_blank" rel="noopener" class="gbtn" style="flex: 1; min-height: 46px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700; font-size: 14px">WhatsApp</a><a href="tel:+18493770100" class="obtn" style="flex: 1; min-height: 46px; border-radius: 999px; border: 1px solid #3A3426; color: #F5D77B; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 600; font-size: 14px">Llamar</a></div></div>
+</div>
+<a href="https://www.instagram.com/jiroeventos/" target="_blank" rel="noopener" class="pcard" style="padding: 22px; border-radius: 24px; background: #FFFFFF; border: 1px solid #ECE4D2; display: flex; align-items: center; gap: 14px; color: #171717; text-decoration: none">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#8A6A12" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8"/></svg>
+<span><span style="display: block; font-weight: 700; font-size: 17px">Instagram</span><span style="color: #5F5A50">@jiroeventos</span></span></a>
+<div style="padding: 22px; border-radius: 24px; background: #FFFFFF; border: 1px solid #ECE4D2; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px">
+<div><span style="display: block; font-size: 11px; letter-spacing: 0.24em; color: #8A6A12; font-weight: 700">HORARIO DE ATENCIÓN</span><span style="display: block; margin-top: 6px">{{horario}}</span></div>
+<div><span style="display: block; font-size: 11px; letter-spacing: 0.24em; color: #8A6A12; font-weight: 700">UBICACIÓN</span><span style="display: block; margin-top: 6px">{{ubicacion}}</span></div>
+</div>
+</div>
+<div style="flex: 1 1 440px; min-width: 0">
+<sc-if value="{{cfNotReady}}" hint-placeholder-val="{{true}}">
+<form onSubmit="{{sendContact}}" style="padding: 28px; background: #FFFFFF; border: 1px solid #ECE4D2; border-radius: 28px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600">Escríbenos</h2>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Nombre *<input type="text" autocomplete="name" value="{{cf.nombre}}" onChange="{{onCf.nombre}}" style="min-height: 50px; border: 1px solid {{cfBd.nombre}}; border-radius: 14px; padding: 0 14px; font-size: 16px; font-weight: 400">
+<sc-if value="{{cfEB.nombre}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{cfE.nombre}}</span></sc-if></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Teléfono<input type="tel" value="{{cf.tel}}" onChange="{{onCf.tel}}" placeholder="809 000 0000" style="min-height: 50px; border: 1px solid {{cfBd.tel}}; border-radius: 14px; padding: 0 14px; font-size: 16px; font-weight: 400">
+<sc-if value="{{cfEB.tel}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{cfE.tel}}</span></sc-if></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Mensaje *<textarea rows="4" value="{{cf.msg}}" onChange="{{onCf.msg}}" style="border: 1px solid {{cfBd.msg}}; border-radius: 14px; padding: 12px 14px; font-size: 16px; font-weight: 400"></textarea>
+<sc-if value="{{cfEB.msg}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{cfE.msg}}</span></sc-if></label>
+<button type="submit" class="gbtn" style="align-self: flex-start; min-height: 54px; padding: 0 30px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; letter-spacing: 0.1em; font-size: 13px">CONTINUAR</button>
+</form>
+</sc-if>
+<sc-if value="{{cfReady}}" hint-placeholder-val="{{false}}">
+<div role="status" style="padding: 28px; background: #080808; color: #FAF8F3; border-radius: 28px; display: flex; flex-direction: column; gap: 12px; animation: jUp .3s ease">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 28px">Tu mensaje está listo</p>
+<a href="{{cfWa}}" target="_blank" rel="noopener" class="gbtn" style="min-height: 54px; border-radius: 999px; background: #D4AF37; color: #080808; display: flex; align-items: center; justify-content: center; text-decoration: none; font-weight: 700">Enviar por WhatsApp</a>
+</div>
+</sc-if>
+</div>
+</div>
+</div>
+</sc-if>
+</main>
+
+<footer style="margin-top: 96px; background: #080808; color: #B8B0A0; font-size: 15px">
+<div style="max-width: 1360px; margin: 0 auto; padding: 64px clamp(16px, 4vw, 48px) 40px; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 36px">
+<div>
+<img src="img:logo-eventos-jiro" alt="Eventos Jiro" width="120" height="113" loading="lazy" style="width: 120px; height: 113px; object-fit: contain; mix-blend-mode: lighten">
+<p style="margin: 10px 0 0; font-size: 11px; letter-spacing: 0.3em; color: #D4AF37">EL LUJO DEL PRESTIGIO</p>
+<p style="margin: 14px 0 0; line-height: 1.65">Organización, decoración, montaje y alquiler de mobiliario y equipos para eventos en República Dominicana.</p>
+</div>
+<nav aria-label="Navegación del pie" style="display: flex; flex-direction: column">
+<p style="margin: 0 0 10px; color: #FAF8F3; font-weight: 600">Navegación</p>
+<sc-for list="{{navItems}}" as="ni" hint-placeholder-count="7"><button type="button" class="flink" onClick="{{ni.go}}" style="border: 0; background: transparent; color: #B8B0A0; text-align: left; padding: 0; min-height: 34px">{{ni.label}}</button></sc-for>
+</nav>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0 0 4px; color: #FAF8F3; font-weight: 600">Servicios</p>
+<span>Bodas y ceremonias</span><span>Cumpleaños y celebraciones</span><span>Eventos corporativos</span><span>Decoración y ambientación</span><span>Alquiler de mobiliario</span><span>Buffet y equipamiento</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0 0 4px; color: #FAF8F3; font-weight: 600">Contacto</p>
+<a href="tel:+18098474966" class="flink" style="color: #B8B0A0; text-decoration: none">809-847-4966</a>
+<a href="tel:+18493770100" class="flink" style="color: #B8B0A0; text-decoration: none">849-377-0100</a>
+<a href="{{waGeneral}}" target="_blank" rel="noopener" class="flink" style="color: #B8B0A0; text-decoration: none">WhatsApp</a>
+<a href="https://www.instagram.com/jiroeventos/" target="_blank" rel="noopener" style="color: #D4AF37; text-decoration: none">Instagram · @jiroeventos</a>
+</div>
+</div>
+<div style="border-top: 1px solid #1E1A12"><p style="max-width: 1360px; margin: 0 auto; padding: 20px clamp(16px, 4vw, 48px); font-size: 13px; color: #8C8576">© 2027 Eventos Jiro. Todos los derechos reservados. Precios referenciales en RD$, sujetos a cotización.</p></div>
+</footer>
+
+<a href="{{waGeneral}}" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a Eventos Jiro" class="gbtn" style="position: fixed; right: 28px; bottom: 28px; z-index: 40; height: 60px; padding: 0 24px 0 20px; border-radius: 30px; background: #D4AF37; color: #080808; display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; box-shadow: 0 14px 34px rgba(8,8,8,0.3); border: 2px solid #080808">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.3 18.7Z"/><path d="M9 10.5c.5 2 2 3.5 4 4l1.2-1.2 1.8.8-.4 1.6c-3.5 0-6.8-3.3-6.8-6.8l1.6-.4.8 1.8Z"/></svg>WhatsApp</a>
+
+<sc-if value="{{hasToast}}" hint-placeholder-val="{{false}}">
+<div role="status" aria-live="polite" style="position: fixed; left: 50%; bottom: 32px; transform: translateX(-50%); z-index: 60; width: 460px; max-width: calc(100% - 32px); background: #171717; color: #FAF8F3; border: 1px solid #3A3426; border-radius: 18px; padding: 12px 12px 12px 18px; display: flex; align-items: center; gap: 12px; box-shadow: 0 16px 40px rgba(0,0,0,0.3); animation: jUp .25s ease">
+<span style="width: 8px; height: 8px; border-radius: 50%; background: #D4AF37"></span>
+<span style="flex: 1; font-size: 15px">{{toastMsg}}</span>
+<sc-if value="{{toastList}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{goCotizacion}}" style="min-height: 40px; padding: 0 16px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; font-size: 13.5px">Ver lista</button></sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{hasLight}}" hint-placeholder-val="{{false}}">
+<div role="dialog" aria-modal="true" aria-label="{{lb.t}}" style="position: fixed; inset: 0; z-index: 80; background: rgba(8,8,8,0.95); color: #FAF8F3; display: flex; align-items: center; justify-content: center; padding: 32px; animation: jFade .25s ease">
+<div style="width: 100%; max-width: 1000px">
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px"><span style="font-size: 13px; letter-spacing: 0.18em; color: #D4AF37">{{lb.pos}} · {{lb.cl}}</span><button type="button" aria-label="Cerrar" onClick="{{closeLight}}" style="width: 48px; height: 48px; border: 1px solid #3A3426; border-radius: 50%; background: transparent; color: #FAF8F3; font-size: 24px">×</button></div>
+<div style="animation: jFade .4s ease"><dc-import name="Foto" src="{{lb.img}}" ico="{{lb.ico}}" tag="{{lb.tag}}" caption="" h="600px" r="26px" s="140" hint-size="100%,600px"></dc-import></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-top: 18px">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600">{{lb.t}}</h2>
+<div style="display: flex; gap: 10px"><button type="button" onClick="{{lightPrev}}" style="min-height: 52px; padding: 0 24px; border: 1px solid #3A3426; border-radius: 999px; background: transparent; color: #FAF8F3; font-weight: 600">Anterior</button><button type="button" class="gbtn" onClick="{{lightNext}}" style="min-height: 52px; padding: 0 24px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700">Siguiente</button></div>
+</div>
+</div>
+</div>
+</sc-if>
+
+</div>
+</x-dc></template>
+<script src="assets/js/react.production.min.js"></script>
+<script src="assets/js/react-dom.production.min.js"></script>
+<script src="assets/js/runtime.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
