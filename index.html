@@ -490,6 +490,9 @@ a{color:#8A6A12}
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Tu nombre *
 <input type="text" autocomplete="name" value="{{f.nombre}}" onChange="{{on.nombre}}" placeholder="Nombre y apellido" style="min-height: 50px; border: 1px solid {{bd.nombre}}; border-radius: 14px; padding: 0 14px; font-size: 16px; font-weight: 400">
 <sc-if value="{{erB.nombre}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{er.nombre}}</span></sc-if></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Tu WhatsApp *
+<input type="tel" inputmode="tel" autocomplete="tel" value="{{f.tel}}" onChange="{{on.tel}}" placeholder="809 000 0000" style="min-height: 50px; border: 1px solid {{bd.tel}}; border-radius: 14px; padding: 0 14px; font-size: 16px; font-weight: 400">
+<sc-if value="{{erB.tel}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{er.tel}}</span></sc-if></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Comentarios
 <textarea rows="3" value="{{f.notas}}" onChange="{{on.notas}}" placeholder="Colores, temática, horario de montaje…" style="border: 1px solid #D8CFB8; border-radius: 14px; padding: 12px 14px; font-size: 16px; font-weight: 400; resize: vertical"></textarea></label>
 <button type="submit" class="gbtn" style="min-height: 56px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; letter-spacing: 0.08em">PREPARAR MENSAJE DE WHATSAPP</button>
@@ -1174,6 +1177,9 @@ a{color:#8A6A12}
 <sc-if value="{{erB.ubic}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{er.ubic}}</span></sc-if></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Tu nombre *<input type="text" autocomplete="name" value="{{f.nombre}}" onChange="{{on.nombre}}" placeholder="Nombre y apellido" style="min-height: 50px; border: 1px solid {{bd.nombre}}; border-radius: 14px; padding: 0 14px; font-size: 16px; font-weight: 400">
 <sc-if value="{{erB.nombre}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{er.nombre}}</span></sc-if></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Tu WhatsApp *
+<input type="tel" inputmode="tel" autocomplete="tel" value="{{f.tel}}" onChange="{{on.tel}}" placeholder="809 000 0000" style="min-height: 50px; border: 1px solid {{bd.tel}}; border-radius: 14px; padding: 0 14px; font-size: 16px; font-weight: 400">
+<sc-if value="{{erB.tel}}" hint-placeholder-val="{{false}}"><span role="alert" style="font-size: 13px; color: #B3261E; font-weight: 500">{{er.tel}}</span></sc-if></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Comentarios<textarea rows="3" value="{{f.notas}}" onChange="{{on.notas}}" placeholder="Colores, temática, horario de montaje…" style="border: 1px solid #D8CFB8; border-radius: 14px; padding: 12px 14px; font-size: 16px; font-weight: 400; resize: vertical"></textarea></label>
 <button type="submit" class="gbtn" style="min-height: 56px; border: 0; border-radius: 999px; background: #D4AF37; color: #080808; font-weight: 700; letter-spacing: 0.1em; font-size: 13px">PREPARAR MENSAJE DE WHATSAPP</button>
 </form>

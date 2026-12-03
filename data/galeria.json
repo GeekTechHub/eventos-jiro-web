@@ -1,0 +1,100 @@
+{
+  "fotos": [
+    {
+      "titulo": "Recepción con telas lavanda y mesas redondas",
+      "categoria": "bodas",
+      "foto": "assets/img/toldo-telas-lavanda.webp",
+      "etiqueta": "Imagen de referencia"
+    },
+    {
+      "titulo": "Mesa imperial frente al mar",
+      "categoria": "especiales",
+      "foto": "assets/img/mesa-imperial-playa.webp",
+      "etiqueta": "Foto real"
+    },
+    {
+      "titulo": "Mesa negra con camino verde y platos dorados",
+      "categoria": "decoracion",
+      "foto": "assets/img/mesa-verde-dorado.webp",
+      "etiqueta": "Imagen de referencia"
+    },
+    {
+      "titulo": "Ambientación bohemia con pampas y arco de telas",
+      "categoria": "decoracion",
+      "foto": "assets/img/decoracion-boho.webp",
+      "etiqueta": "Foto real"
+    },
+    {
+      "titulo": "Salón Eventos Jiro con sillas de banquete",
+      "categoria": "empresariales",
+      "foto": "assets/img/salon-jiro-sillas-azules.webp",
+      "etiqueta": "Foto real"
+    },
+    {
+      "titulo": "Montaje con sillas Tiffany y mantelería turquesa",
+      "categoria": "bodas",
+      "foto": "assets/img/montaje-tiffany-turquesa.webp",
+      "etiqueta": "Foto real"
+    },
+    {
+      "titulo": "Fiesta en jardín con bolas de espejo",
+      "categoria": "especiales",
+      "foto": "assets/img/evento-jardin-luces.webp",
+      "etiqueta": "Imagen de referencia"
+    },
+    {
+      "titulo": "Mesa de gala con mantel de satín dorado",
+      "categoria": "empresariales",
+      "foto": "assets/img/mantel-satin-dorado.webp",
+      "etiqueta": "Imagen de referencia"
+    },
+    {
+      "titulo": "Buffet junto a la piscina, mesa negra y dorada",
+      "categoria": "buffet",
+      "foto": "assets/img/buffet-chafing-piscina.webp",
+      "etiqueta": "Foto real"
+    },
+    {
+      "titulo": "Sillas Tiffany con caídas de tul y flores",
+      "categoria": "bodas",
+      "foto": "assets/img/lazos-tul-sillas-tiffany.webp",
+      "etiqueta": "Imagen de referencia"
+    },
+    {
+      "titulo": "Vajilla floral sobre mesa de madera",
+      "categoria": "mesas",
+      "foto": "assets/img/vajilla-floral-mesa-madera.webp",
+      "etiqueta": "Imagen de referencia"
+    },
+    {
+      "titulo": "Detalle personalizado Eventos Jiro",
+      "categoria": "decoracion",
+      "foto": "assets/img/detalle-logo-jiro.webp",
+      "etiqueta": "Foto real"
+    },
+    {
+      "titulo": "Sillas con fundas blancas y lazos azul rey",
+      "categoria": "cumple",
+      "foto": "assets/img/fundas-lazos-azul.webp",
+      "etiqueta": "Foto real"
+    },
+    {
+      "titulo": "Ceremonia en el salón Eventos Jiro",
+      "categoria": "especiales",
+      "foto": "assets/img/salon-jiro.webp",
+      "etiqueta": "Foto real"
+    },
+    {
+      "titulo": "Sillas Crossback, Ghost y de jardín",
+      "categoria": "mesas",
+      "foto": "assets/img/sillas-crossback-ghost-jardin.webp",
+      "etiqueta": "Foto real"
+    },
+    {
+      "titulo": "Cubiertos dorados sobre vajilla de filo dorado",
+      "categoria": "mesas",
+      "foto": "assets/img/cubiertos-dorados.webp",
+      "etiqueta": "Imagen de referencia"
+    }
+  ]
+}

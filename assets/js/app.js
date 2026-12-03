@@ -31,13 +31,14 @@ class Component extends DCLogic {
   constructor() {
     super(...arguments);
     this.D = this.buildData();
+    this.applyData();
     this.scrollEl = null;
     this.state = {
       page: 'home', menu: false, sheet: false, mega: false,
       q: '', cat: 'todas', sort: 'rel', onlyReal: false,
       pid: 'silla-crossback', img: 0, qty: 10,
       list: [],
-      f: { tipo: '', fecha: '2026-12-12', ubic: '', prov: 'Santo Domingo', inv: '', nombre: '', notas: '' },
+      f: { tipo: '', fecha: '', ubic: '', prov: 'Santo Domingo', inv: '', nombre: '', tel: '', notas: '' }, folio: '',
       errors: {}, ready: false,
       gcat: 'todas', light: -1, toast: null,
       cf: { nombre: '', tel: '', msg: '' }, cfErr: {}, cfReady: false
@@ -163,6 +164,26 @@ class Component extends DCLogic {
       tipos: ['Boda', 'Cumpleaños', 'Quinceañero', 'Baby shower', 'Graduación', 'Evento corporativo', 'Cena privada', 'Decoración', 'Alquiler de mobiliario', 'Buffet', 'Otro']
     };
   }
+  applyData() {
+    // Datos editables desde el panel (Pages CMS): data/catalogo.json, data/galeria.json, data/sitio.json
+    const X = window.JIRO_DATA || {}, D = this.D;
+    const clean = s => s ? String(s).trim().replace(/^\//, '') : '';
+    const slug = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    if (X.catalogo && Array.isArray(X.catalogo.productos) && X.catalogo.productos.length) {
+      const seen = {};
+      D.products = X.catalogo.productos.filter(q => q && q.nombre).map((q, i) => {
+        let id = q.id || slug(q.nombre) || ('p' + i); if (seen[id]) id = id + '-' + i; seen[id] = 1;
+        const foto = clean(q.foto);
+        return { id: id, n: String(q.nombre), c: q.categoria || 'mobiliario', d: q.descripcion || '', p: Number(q.precio) || 0, u: q.unidad || 'por unidad',
+          img: foto, pos: q.encuadre || '50% 50%', z: Number(q.zoom) || 1, ico: q.icono || 'silla', tag: foto ? (q.tipo_foto === 'ref' ? 'ref' : 'real') : 'demo',
+          stock: q.inventario || '', min: Math.max(1, parseInt(q.minimo, 10) || 1), feat: !!q.destacado, hidden: !!q.oculto };
+      });
+    }
+    if (X.galeria && Array.isArray(X.galeria.fotos) && X.galeria.fotos.filter(g => g && g.foto).length) {
+      D.gallery = X.galeria.fotos.filter(g => g && g.foto).map(g => ({ c: g.categoria || 'especiales', t: g.titulo || '', img: clean(g.foto), tag: g.etiqueta || 'Foto real', ico: '' }));
+    }
+    if (X.sitio) { if (X.sitio.horario) D.horario = String(X.sitio.horario); if (X.sitio.ubicacion) D.ubicacion = String(X.sitio.ubicacion); }
+  }
   norm(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
   money(n) { return 'RD$ ' + Number(n || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
   dmy(iso) { if (!iso) return '—'; const a = String(iso).split('-'); return a.length === 3 ? a[2] + '/' + a[1] + '/' + a[0] : iso; }
@@ -190,7 +211,7 @@ class Component extends DCLogic {
     else list.sort((a, b) => (b.tag === 'real' ? 2 : b.tag === 'ref' ? 1 : 0) - (a.tag === 'real' ? 2 : a.tag === 'ref' ? 1 : 0));
     return list;
   }
-  gvm(i) { const g = this.D.gallery[i]; return { t: g.t, img: g.img, open: () => this.go('galeria', { gcat: 'todas', light: i }) }; }
+  gvm(i) { const g = this.D.gallery[i] || this.D.gallery[0] || { t: '', img: '' }; return { t: g.t, img: g.img, open: () => this.go('galeria', { gcat: 'todas', light: i }) }; }
   askMsg(p) { return 'Hola EVENTOS JIRO, quiero consultar la disponibilidad de: ' + p.n + (this.state.f.fecha ? ' para el ' + this.dmy(this.state.f.fecha) : '') + '.'; }
   vm(p) {
     const inList = !!this.state.list.find(x => x.id === p.id);
@@ -208,7 +229,7 @@ class Component extends DCLogic {
     return 'Hola EVENTOS JIRO, quiero solicitar una cotización.\n\n' +
       (lines.length ? 'Productos:\n' + lines.join('\n') + '\n\n' : '') +
       'Tipo de celebración: ' + (f.tipo || '—') + '\nFecha del evento: ' + this.dmy(f.fecha) + '\nUbicación: ' + f.ubic + ', ' + f.prov +
-      (f.inv ? '\nInvitados aproximados: ' + f.inv : '') + '\nNombre: ' + f.nombre + (f.notas ? '\nComentarios: ' + f.notas : '');
+      (f.inv ? '\nInvitados aproximados: ' + f.inv : '') + '\nNombre: ' + f.nombre + (f.tel ? '\nWhatsApp: ' + f.tel : '') + (f.notas ? '\nComentarios: ' + f.notas : '') + (s.folio ? '\n\nFolio: ' + s.folio : '');
   }
   setF(k, v) { const f = Object.assign({}, this.state.f); f[k] = v; const e = Object.assign({}, this.state.errors); delete e[k]; delete e.items; this.setState({ f: f, errors: e, ready: false }); }
   prepare(ev) {
@@ -217,12 +238,25 @@ class Component extends DCLogic {
     if (!s.list.length && !f.notas.trim()) e.items = 'Agrega al menos un producto o describe lo que necesitas en comentarios.';
     if (!f.tipo) e.tipo = 'Elige el tipo de celebración.';
     if (!f.fecha) e.fecha = 'Indica la fecha del evento.';
-    else if (f.fecha < '2026-11-19') e.fecha = 'La fecha debe ser a partir de hoy.';
+    else if (f.fecha < new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10)) e.fecha = 'La fecha debe ser a partir de hoy.';
     if (!f.ubic.trim()) e.ubic = 'Indica el lugar o sector del evento.';
     if (!f.nombre.trim()) e.nombre = 'Escribe tu nombre.';
+    if (String(f.tel || '').replace(/\D/g, '').length < 10) e.tel = 'Escribe tu WhatsApp de 10 dígitos, ej. 809 000 0000.';
     if (Object.keys(e).length) { this.setState({ errors: e, ready: false }); this.notify('Revisa los campos marcados'); return; }
     this.setState({ errors: {}, ready: true });
     this.notify('Tu solicitud está lista para enviar');
+    this.saveQuote();
+  }
+  saveQuote() {
+    // Guarda la cotización en el panel (Supabase). Si falla, el envío por WhatsApp funciona igual.
+    const S = window.JIRO_SB; if (!S || !window.fetch) return;
+    const s = this.state, f = s.f;
+    const p = { nombre: f.nombre.trim(), telefono: f.tel, tipo_evento: f.tipo, fecha_evento: f.fecha, provincia: f.prov, lugar: f.ubic, invitados: String(f.inv || '').replace(/\D/g, '').slice(0, 6), comentarios: f.notas, items: s.list.map(x => ({ producto_id: x.id, cantidad: x.qty })) };
+    const sig = JSON.stringify(p);
+    if (sig === this.lastSig && s.folio) return;
+    this.lastSig = sig;
+    fetch(S.url + '/rest/v1/rpc/crear_cotizacion', { method: 'POST', headers: { apikey: S.key, 'Content-Type': 'application/json' }, body: JSON.stringify({ p: p }) })
+      .then(r => r.ok ? r.json() : null).then(folio => { if (folio) this.setState({ folio: String(folio) }); }).catch(() => {});
   }
   renderVals() {
     const s = this.state, D = this.D, IMG = D.IMG;
@@ -252,7 +286,7 @@ class Component extends DCLogic {
     const refTotal = s.list.reduce((a, x) => a + this.prod(x.id).p * x.qty, 0);
     const pieces = s.list.reduce((a, x) => a + x.qty, 0);
     const er = s.errors; const bdc = k => er[k] ? '#B3261E' : '#D8CFB8';
-    const on = {}; ['tipo', 'fecha', 'ubic', 'prov', 'inv', 'nombre', 'notas'].forEach(k => { on[k] = e => this.setF(k, e.target.value); });
+    const on = {}; ['tipo', 'fecha', 'ubic', 'prov', 'inv', 'nombre', 'tel', 'notas'].forEach(k => { on[k] = e => this.setF(k, e.target.value); });
 
     const gl = D.gallery.filter(g => s.gcat === 'todas' || g.c === s.gcat);
     const gcl = id => (D.gcats.find(g => g.id === id) || {}).l || '';
@@ -265,8 +299,8 @@ class Component extends DCLogic {
     const NAV = [['home', 'Inicio'], ['servicios', 'Servicios'], ['catalogo', 'Catálogo'], ['galeria', 'Galería'], ['salon', 'Nuestro salón'], ['nosotros', 'Nosotros'], ['contacto', 'Contacto']];
     const cur = id => page === id || (id === 'catalogo' && page === 'detalle');
     const tabDefs = [['home', 'Inicio'], ['catalogo', 'Catálogo'], ['cotizacion', 'Cotización'], ['galeria', 'Galería'], ['contacto', 'Contacto']];
-    const horario = this.props.horario || 'Lunes a sábado · [hora de apertura] – [hora de cierre]';
-    const ubicacion = this.props.ubicacion || '[Sector y ciudad] · República Dominicana';
+    const horario = this.D.horario || this.props.horario || 'Lunes a sábado · [hora de apertura] – [hora de cierre]';
+    const ubicacion = this.D.ubicacion || this.props.ubicacion || '[Sector y ciudad] · República Dominicana';
 
     return {
       setScroll: el => { this.scrollEl = el; },
@@ -309,9 +343,9 @@ class Component extends DCLogic {
 
       lines: lines, pieces: pieces, refTotal: this.money(refTotal), emptyList: () => { this.setState({ list: [], ready: false }); this.notify('Vaciaste tu lista'); },
       f: s.f, on: on, tipos: D.tipos.map(t => ({ t: t })),
-      er: { items: er.items || '', tipo: er.tipo || '', fecha: er.fecha || '', ubic: er.ubic || '', nombre: er.nombre || '' },
-      erB: { items: !!er.items, tipo: !!er.tipo, fecha: !!er.fecha, ubic: !!er.ubic, nombre: !!er.nombre },
-      bd: { tipo: bdc('tipo'), fecha: bdc('fecha'), ubic: bdc('ubic'), nombre: bdc('nombre') },
+      er: { items: er.items || '', tipo: er.tipo || '', fecha: er.fecha || '', ubic: er.ubic || '', nombre: er.nombre || '', tel: er.tel || '' },
+      erB: { items: !!er.items, tipo: !!er.tipo, fecha: !!er.fecha, ubic: !!er.ubic, nombre: !!er.nombre, tel: !!er.tel },
+      bd: { tipo: bdc('tipo'), fecha: bdc('fecha'), ubic: bdc('ubic'), nombre: bdc('nombre'), tel: bdc('tel') },
       prepare: e => this.prepare(e), ready: s.ready, notReady: !s.ready,
       waQuote: this.wa(this.quoteMsg()), waQuote2: this.wa(this.quoteMsg(), D.WA2), quotePreview: this.quoteMsg(),
       editQuote: () => this.setState({ ready: false }),
@@ -346,4 +380,25 @@ class Component extends DCLogic {
 
 
 return Component; }, 'tpl-desktop');
-DC.mount('Main', document.getElementById('app'), 960);
+(function () {
+  var v = '?v=' + Date.now();
+  function get(u) { return fetch(u + v, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }); }
+  var go = function () { DC.mount('Main', document.getElementById('app'), 960); };
+  if (!window.fetch) return go();
+  var SB = window.JIRO_SB = { url: 'https://adusbvfmfudystdoddfy.supabase.co', key: 'sb_publishable_ho7iA2jyoIzFjHEC9qiZBw_ffmyFV8D' };
+  function sb(path) { return fetch(SB.url + '/rest/v1/' + path, { headers: { apikey: SB.key } }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  var timeout = new Promise(function (_, rej) { setTimeout(function () { rej(new Error('timeout')); }, 6000); });
+  Promise.race([Promise.all([sb('productos?select=*&order=orden.asc,nombre.asc'), sb('galeria?select=*&order=orden.asc,id.asc'), sb('sitio?select=horario,ubicacion&id=eq.1')]), timeout])
+    .then(function (a) {
+      window.JIRO_DATA = {
+        catalogo: { productos: a[0].map(function (r) { return { id: r.id, nombre: r.nombre, categoria: r.categoria, descripcion: r.descripcion, precio: Number(r.precio), unidad: r.unidad, foto: r.foto, tipo_foto: r.tipo_foto, encuadre: r.encuadre, zoom: Number(r.zoom), icono: r.icono, inventario: r.inventario_texto, minimo: r.minimo, destacado: r.destacado, oculto: r.oculto }; }) },
+        galeria: { fotos: a[1].map(function (r) { return { foto: r.foto, titulo: r.titulo, categoria: r.categoria, etiqueta: r.etiqueta }; }) },
+        sitio: a[2][0] || null
+      };
+    })
+    .catch(function () {
+      return Promise.all([get('data/catalogo.json'), get('data/galeria.json'), get('data/sitio.json')])
+        .then(function (a) { window.JIRO_DATA = { catalogo: a[0], galeria: a[1], sitio: a[2] }; });
+    })
+    .catch(function () {}).then(go);
+})();
