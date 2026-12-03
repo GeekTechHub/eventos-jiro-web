@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://eventosjiro.com/</loc>
     <lastmod>2026-12-03</lastmod>
@@ -13,5 +13,19 @@
     <image:image><image:loc>https://eventosjiro.com/assets/img/decoracion-boho.webp</image:loc></image:image>
     <image:image><image:loc>https://eventosjiro.com/assets/img/buffet-chafing-piscina.webp</image:loc></image:image>
     <image:image><image:loc>https://eventosjiro.com/assets/img/salon-jiro.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://eventosjiro.com/punta-cana/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eventosjiro.com/punta-cana/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eventosjiro.com/en/punta-cana/"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://eventosjiro.com/en/punta-cana/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eventosjiro.com/punta-cana/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eventosjiro.com/en/punta-cana/"/>
+    <priority>0.9</priority>
   </url>
 </urlset>
