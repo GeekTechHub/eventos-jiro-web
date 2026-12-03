@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://eventosjiro.com/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://eventosjiro.com/assets/img/og-eventos-jiro.jpg</image:loc></image:image>
+    <image:image><image:loc>https://eventosjiro.com/assets/img/mesa-imperial-playa.webp</image:loc></image:image>
+    <image:image><image:loc>https://eventosjiro.com/assets/img/montaje-tiffany-turquesa.webp</image:loc></image:image>
+    <image:image><image:loc>https://eventosjiro.com/assets/img/salon-jiro-sillas-azules.webp</image:loc></image:image>
+    <image:image><image:loc>https://eventosjiro.com/assets/img/sillas-crossback-ghost-jardin.webp</image:loc></image:image>
+    <image:image><image:loc>https://eventosjiro.com/assets/img/decoracion-boho.webp</image:loc></image:image>
+    <image:image><image:loc>https://eventosjiro.com/assets/img/buffet-chafing-piscina.webp</image:loc></image:image>
+    <image:image><image:loc>https://eventosjiro.com/assets/img/salon-jiro.webp</image:loc></image:image>
+  </url>
+</urlset>
