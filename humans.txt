@@ -1,0 +1,10 @@
+/* TEAM */
+Desarrollo web, panel administrativo y SEO: Jean Nelson Cabrera Mella (Jean Cabrera)
+Empresa: SecurityServ RD
+Sitio: https://securityservrd.com/
+País: República Dominicana
+
+/* SITE */
+Cliente: Eventos Jiro — https://eventosjiro.com/
+Publicado: 2026
+Tecnología: HTML, React, Supabase, GitHub Pages, Cloudflare
